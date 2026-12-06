@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "sync:shared": "(echo \"// COPY of backend/shared/src/index.ts — frontend is a separate repo. Update with: npm run sync:shared\"; cat ../backend/shared/src/index.ts) > src/shared/index.ts"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.51.23",

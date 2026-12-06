@@ -7,11 +7,11 @@ export default defineConfig({
   resolve: {
     alias: {
       '@': path.resolve(__dirname, 'src'),
-      '@brightminds/shared': path.resolve(__dirname, '../backend/shared/src/index.ts'),
+      '@brightminds/shared': path.resolve(__dirname, 'src/shared/index.ts'),
       zod: path.resolve(__dirname, 'node_modules/zod'),
     },
   },
-  // the shared code lives in ../backend: let the dev server read it
+  // shared code is copied into src/shared (npm run sync:shared)
   server: { fs: { allow: ['..'] }, port: 5173, proxy: { '/api': { target: 'http://localhost:4000', changeOrigin: true } } },
   test: { environment: 'jsdom', include: ['src/**/*.test.{ts,tsx}'] },
 });
