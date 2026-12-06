@@ -1,0 +1,306 @@
+{
+  "nav": {
+    "home": "Ana sayfa",
+    "about": "Hakkımızda",
+    "programs": "Programlar",
+    "parents": "Veliler için",
+    "contact": "İletişim",
+    "login": "Giriş yap",
+    "openApp": "Panele git",
+    "trial": "Ücretsiz deneme dersi",
+    "menu": "Menü"
+  },
+  "footer": {
+    "tagline": "Çocuklar için zihinden aritmetik, hafıza, mantık, hızlı okuma ve güzel yazı; öğretmenler için profesyonel eğitim.",
+    "pages": "Sayfalar",
+    "platform": "Platform",
+    "registerParent": "Kayıt ol",
+    "contact": "İletişim",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "home": {
+    "eyebrow": "Zihinden aritmetik ve hafıza okulu",
+    "title": "Çocuğunuz sayılarla",
+    "titleAccent": "düşünmeyi öğrensin",
+    "lead": "Abaküsle başlayıp zihinden hesaplamaya geçiyoruz. Dikkat, hafıza ve özgüven her derste güçlenir; siz de gelişimi telefonunuzdan takip edersiniz.",
+    "ctaPrograms": "Programları incele",
+    "point1": "Küçük gruplar",
+    "point2": "Online ve yüz yüze dersler",
+    "point3": "Veliler için raporlar",
+    "chipTournament": "Grup turnuvaları",
+    "chipTournamentSub": "Arkadaşlarla yarış",
+    "chipProgress": "Gelişim",
+    "chipProgressSub": "Günlük ve aylık",
+    "benefitsTitle": "Zihinden aritmetik çocuğa ne kazandırır?",
+    "benefitsLead": "Amaç yalnızca hızlı hesaplamak değil. Çocuk dikkatini toplamayı, gördüğünü ve duyduğunu akılda tutmayı öğrenir.",
+    "benefits": {
+      "focus": {
+        "t": "Dikkat ve odaklanma",
+        "d": "Flaş kartlarla çalışma, çocuğun bir işe daha uzun süre odaklanmasını sağlar."
+      },
+      "speed": {
+        "t": "Hızlı hesaplama",
+        "d": "Abaküs zihinde canlanır; çok basamaklı işlemler kâğıtsız yapılır."
+      },
+      "memory": {
+        "t": "Hafıza",
+        "d": "Sayıları ve dizileri görüntü olarak hatırlama alışkanlığı gelişir."
+      },
+      "confidence": {
+        "t": "Özgüven",
+        "d": "Küçük başarılar ve turnuvalar matematiğe ilgiyi artırır."
+      }
+    },
+    "programsTitle": "Programlarımız",
+    "programsLead": "Zihinden aritmetikten mantığa, hızlı okumadan güzel yazıya: çocuğunuzun yaşına ve ilgisine uygun programlar.",
+    "stepsTitle": "Nasıl başlıyoruz?",
+    "stepsLead": "İlk aramadan ilk turnuvaya, dört basit adım.",
+    "steps": {
+      "s1": {
+        "t": "Deneme dersi",
+        "d": "Formu doldurursunuz, sizi arayıp ücretsiz deneme dersi ayarlarız."
+      },
+      "s2": {
+        "t": "Seviye belirleme",
+        "d": "Öğretmen çocuğun yaşını ve seviyesini değerlendirip uygun grubu seçer."
+      },
+      "s3": {
+        "t": "Düzenli dersler",
+        "d": "Online veya yüz yüze grup dersleri, aralarda platformda ödevler."
+      },
+      "s4": {
+        "t": "Sonuçları takip edersiniz",
+        "d": "Her dersten sonra öğretmen raporu, devam durumu ve gelişim grafikleri."
+      }
+    },
+    "platformTitle": "Her şey tek platformda",
+    "platformLead": "Öğrenci, öğretmen ve veli aynı sistemde çalışır; hiçbir şey kâğıtta kaybolmaz.",
+    "platform": {
+      "trainer": {
+        "t": "Online antrenör",
+        "d": "Abaküs kurallarıyla flaş çalışmalar. Cevaplar otomatik değerlendirilir ve geçmişte saklanır."
+      },
+      "homework": {
+        "t": "Ödevler",
+        "d": "Öğretmen verir, çocuk evde yapar, sonuç hemen görünür."
+      },
+      "tournaments": {
+        "t": "Turnuvalar",
+        "d": "Grup içinde ve gruplar arasında yarışmalar, sıralama tablosuyla."
+      },
+      "lessons": {
+        "t": "Ders programı",
+        "d": "Online derslere tek tıkla katılım, yüz yüze dersler için hatırlatmalar."
+      },
+      "reports": {
+        "t": "Öğretmen raporları",
+        "d": "Dersten sonra kısa değerlendirme, fotoğraf ve videolarla."
+      },
+      "materials": {
+        "t": "Materyaller",
+        "d": "Dersi evde tekrar etmek için video, PDF ve görseller."
+      }
+    },
+    "ctaTitle": "İlk ders ücretsiz",
+    "ctaText": "Çocuğunuzun zihinden aritmetiği ne kadar sevdiğini kendi gözünüzle görün."
+  },
+  "programs": {
+    "title": "Programlar",
+    "lead": "Çocuklar için gelişim programları ve öğretmenler için profesyonel eğitim. Her programın kendi yöntemi ve sonuç ölçme sistemi var.",
+    "ages": "{{ages}} yaş",
+    "more": "Ayrıntılar",
+    "formatTitle": "Dersler nasıl işlenir?",
+    "formatLead": "Aileniz için uygun olan biçimi seçin. Program ve gelişim takibi aynıdır.",
+    "format": {
+      "online": {
+        "t": "Online",
+        "d": "Zoom veya Google Meet üzerinden. Bağlantı ders programında görünür, tek tıkla katılırsınız."
+      },
+      "class": {
+        "t": "Yüz yüze",
+        "d": "Sınıfta öğretmenle canlı ders: çocuk gerçek abaküsle çalışır, öğretmen yanındadır."
+      },
+      "groups": {
+        "t": "Küçük gruplar",
+        "d": "Yaşa ve seviyeye göre gruplar; öğretmen her çocuğa zaman ayırabilir."
+      }
+    },
+    "faqTitle": "Sık sorulan sorular",
+    "faq": [
+      {
+        "q": "Çocuğum matematikte zorlanıyor. Yine de başlayabilir mi?",
+        "a": "Evet. Dersler sıfırdan başlar ve çocuğun seviyesine uyarlanır. Çoğu zaman matematiğe ilgiyi yeniden bulanlar tam da bu çocuklardır."
+      },
+      {
+        "q": "Abaküs almak gerekiyor mu?",
+        "a": "Deneme dersi için gerekmez. Derslere başladıktan sonra neye ihtiyaç olacağını öğretmen söyler."
+      },
+      {
+        "q": "Evde ne kadar çalışmak gerekir?",
+        "a": "Günlük kısa bir çalışma yeterlidir. Ödevler platformdadır, sonuçları siz de görürsünüz."
+      },
+      {
+        "q": "Çocuğumun gelişimini nasıl takip edebilirim?",
+        "a": "Veli panelinde günlük ve aylık sonuçlar, devam durumu, öğretmen raporları ve bildirimler bulunur."
+      },
+      {
+        "q": "Deneme dersi gerçekten ücretsiz mi?",
+        "a": "Evet. Formu doldurun, uygun zamanı belirlemek için sizinle iletişime geçelim."
+      }
+    ],
+    "ctaTitle": "Hangi programın uygun olduğundan emin değil misiniz?",
+    "ctaText": "Deneme dersinde öğretmen çocuğunuzla tanışıp öneride bulunur.",
+    "kidsTitle": "Çocuklar için",
+    "kidsLead": "Dikkat, düşünme, okuma ve yazma becerilerini geliştiren programlar.",
+    "teachersTitle": "Öğretmen yetiştirme",
+    "teachersLead": "Mantık veya hızlı okuma öğretmeni olmak isteyenler için profesyonel programlar.",
+    "week": "Hafta {{n}}",
+    "enroll": "Kayıt ol",
+    "enrollTeacher": "Eğitime başvur",
+    "all": "Tüm programlar",
+    "audience": {
+      "kids": "Çocuklar için",
+      "teachers": "Öğretmenler için"
+    },
+    "teacherCtaTitle": "Öğretmen olmak mı istiyorsunuz?",
+    "teacherCtaText": "Başvurun; program, takvim ve ücretler hakkında ayrıntılı bilgi verelim."
+  },
+  "about": {
+    "title": "BrightMinds hakkında",
+    "lead": "Çocuklara sayılardan korkmamayı, dikkatini toplamayı ve kendine inanmayı öğretiyoruz.",
+    "storyTitle": "Misyonumuz",
+    "story1": "Bright Minds Academy, çocuklar için zihinden aritmetik, hafıza, mantık, hızlı okuma ve güzel yazı akademisidir. Amacımız öğrenmeyi ezber kurallar yerine keyifli bir oyun gibi kurgulamaktır.",
+    "story2": "Dersleri modern bir platformla birleştiriyoruz: öğretmen ödev verir, çocuk çalışır, veli sonucu görür. Derste başlayan iş evde devam eder.",
+    "method": {
+      "m1": {
+        "t": "Abaküsle hesaplama",
+        "d": "Boncukları elle hareket ettirerek sayının yapısını kavramak."
+      },
+      "m2": {
+        "t": "Zihindeki abaküs",
+        "d": "Abaküsü hayal ederek kâğıtsız ve araçsız hesaplamak."
+      },
+      "m3": {
+        "t": "Hız ve doğruluk",
+        "d": "Flaş kartlar, ödevler ve turnuvalarla beceriyi pekiştirmek."
+      }
+    },
+    "valuesTitle": "Değerlerimiz",
+    "valuesLead": "Her derste uyduğumuz ilkeler.",
+    "values": {
+      "v1": {
+        "t": "Her çocuğa ilgi",
+        "d": "Küçük gruplar ve bireysel yaklaşım: kimse geride kalmaz."
+      },
+      "v2": {
+        "t": "Görünür gelişim",
+        "d": "Sonuçlar ölçülür ve grafiklerde gösterilir, tahmin edilmez."
+      },
+      "v3": {
+        "t": "Velilerle şeffaflık",
+        "d": "Derste ne olduğunu her zaman bilirsiniz."
+      },
+      "v4": {
+        "t": "Güvenli ortam",
+        "d": "Çocukların verileri korunur, yalnızca ilgili kişiler görür."
+      }
+    },
+    "teachersTitle": "Öğretmenlerimiz",
+    "teachersText": "Öğretmenlerimiz zihinden aritmetik yöntemi konusunda eğitim almıştır ve çocuklarla çalışmayı severler.",
+    "teachersPoints": [
+      "Yöntem konusunda eğitim",
+      "Her dersten sonra veliye rapor",
+      "Çocuğun hızına uygun yaklaşım"
+    ],
+    "ctaTitle": "Bizimle tanışın",
+    "ctaText": "Ücretsiz deneme dersine gelin, öğretmeni ve yöntemi yakından tanıyın."
+  },
+  "parents": {
+    "title": "Veliler için",
+    "lead": "Çocuğunuzun derslerini, sonuçlarını ve ödemelerini tek yerden, telefonunuzdan takip edin.",
+    "features": {
+      "progress": {
+        "t": "Günlük ve aylık sonuçlar",
+        "d": "Hız ve doğruluk grafikleriyle çocuğunuzun gelişimini görürsünüz."
+      },
+      "reports": {
+        "t": "Fotoğraflı ve videolu raporlar",
+        "d": "Öğretmen dersten sonra değerlendirme yazar, fotoğraf ve video ekler."
+      },
+      "attendance": {
+        "t": "Devam durumu",
+        "d": "Hangi derslere katıldığı, hangisini kaçırdığı bir bakışta."
+      },
+      "payments": {
+        "t": "Ödemeler",
+        "d": "Aylık ödemeler ve borç durumu: neyin ödendiği net görünür."
+      },
+      "notifications": {
+        "t": "Bildirimler",
+        "d": "Yeni ders, ödev, turnuva ve duyurulardan hemen haberdar olun."
+      },
+      "children": {
+        "t": "Tek hesapta birden fazla çocuk",
+        "d": "Tüm çocuklarınızı tek bir veli hesabından yönetin."
+      }
+    },
+    "accountTitle": "Çocuğun kendi hesabı",
+    "accountText": "Çocuğun hesabını veli oluşturur. İsterseniz çocuk ödev ve çalışmalar için kendi girişiyle oturum açabilir.",
+    "accountPoints": [
+      "Çocuğun hesabını siz oluşturursunuz",
+      "Çocuk için ayrı giriş (isteğe bağlı)",
+      "Çocuk yalnızca kendi sonuçlarını görür"
+    ],
+    "preview": {
+      "speed": "Hesaplama hızı",
+      "accuracy": "Doğruluk",
+      "homework": "Ödevler",
+      "reportTitle": "Yeni rapor",
+      "reportText": "Öğretmen bugünkü ders hakkında değerlendirme yazdı"
+    },
+    "ctaTitle": "Veli hesabı oluşturun",
+    "ctaText": "Kayıt bir dakika sürer. Ardından çocuğunuzu ekleyin.",
+    "register": "Kayıt ol"
+  },
+  "contact": {
+    "title": "İletişim",
+    "lead": "Ücretsiz deneme dersine kaydolun veya sorunuzu gönderin. En kısa sürede size dönüş yapacağız.",
+    "detailsTitle": "Bize ulaşın",
+    "detailsLead": "Arayın, yazın veya formu doldurun.",
+    "phone": "Telefon",
+    "email": "E-posta",
+    "address": "Adres",
+    "whatsappWrite": "WhatsApp'tan yazın",
+    "formTitle": "Ücretsiz deneme dersine kaydolun",
+    "formLead": "Bilgilerinizi bırakın, yöneticimiz sizi arasın.",
+    "parentName": "Velinin adı",
+    "childAge": "Çocuğun yaşı",
+    "program": "Program",
+    "programs": {
+      "mental": "Zihinden aritmetik",
+      "memory": "Hafıza gelişimi",
+      "logic": "Mantık dersleri",
+      "reading": "Hızlı okuma ve okuduğunu anlama",
+      "handwriting": "Güzel yazı eğitimi",
+      "teacherLogic": "Mantık öğretmeni yetiştirme",
+      "teacherReading": "Hızlı okuma öğretmeni yetiştirme",
+      "unsure": "Henüz bilmiyorum"
+    },
+    "message": "Soru veya not (isteğe bağlı)",
+    "messagePh": "Örneğin: hangi günler size uygun?",
+    "submit": "Başvuru gönder",
+    "consent": "Göndererek bilgilerinizin yalnızca sizinle iletişim için kullanılmasını kabul edersiniz.",
+    "required": "Bu alanı doldurun",
+    "phoneInvalid": "Geçerli bir telefon numarası girin",
+    "successTitle": "Başvurunuz alındı!",
+    "successText": "Yöneticimiz en kısa sürede sizinle iletişime geçecek.",
+    "again": "Yeni başvuru",
+    "error": "Gönderilemedi. Lütfen biraz sonra tekrar deneyin.",
+    "rateLimited": "Çok fazla başvuru gönderildi. Bir saat sonra tekrar deneyin.",
+    "groupKids": "Çocuklar için",
+    "groupTeachers": "Öğretmen yetiştirme",
+    "yourName": "Adınız",
+    "formTitleTeacher": "Öğretmen yetiştirme programına başvurun",
+    "formLeadTeacher": "Bilgilerinizi bırakın, yöneticimiz sizi arayıp program hakkında ayrıntılı bilgi versin."
+  }
+}

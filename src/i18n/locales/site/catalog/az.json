@@ -1,0 +1,162 @@
+{
+ "mental": {
+  "name": "Mental arifmetika", "tag": "Abakus → zehində hesab",
+  "summary": "Uşaq əvvəlcə abakusla toplama və çıxmanı öyrənir, sonra abakusu zehində təsəvvür edərək hesablayır.",
+  "highlights": ["Abakusla tanışlıq və birbaşa hesablama", "Flash kartlarla sürət məşqləri", "Qrup turnirləri və reytinq"],
+  "intro": ["Mental arifmetika uşağa hesablamağı əzbər qayda kimi yox, oyun kimi öyrədir. Abakusla başlanan iş zamanla zehində, kağızsız və alətsiz hesablamaya çevrilir.", "Dərslər səviyyələrə bölünür: uşaq öz tempi ilə irəliləyir, hər səviyyənin sonunda nəticələr yoxlanılır."],
+  "blocks": [
+   { "type": "list", "title": "Proqramda nələr var?", "items": ["Abakusla tanışlıq və birbaşa hesablama", "5 və 10 qaydaları («qardaşlar» və «dostlar»)", "Flash kartlarla sürət məşqləri", "Çoxrəqəmli ədədlər, vurma və bölmə", "Qrup turnirləri və reytinq"] }
+  ]
+ },
+ "memory": {
+  "name": "Yaddaşın inkişafı", "tag": "Diqqət və yadda saxlama",
+  "summary": "Uşaq məlumatı obrazlarla yadda saxlamağı, diqqətini idarə etməyi və eşitdiyini ardıcıl təkrarlamağı öyrənir.",
+  "highlights": ["Vizual və eşitmə yaddaşı üçün oyunlar", "Assosiasiya və obraz texnikaları", "Məktəb dərslərinə tətbiq"],
+  "intro": ["Yaxşı yaddaş öyrənilən bacarıqdır. Oyunlar və xüsusi texnikalarla uşaq rəqəmləri, sözləri və şəkilləri obraz kimi yadda saxlamağı öyrənir."],
+  "blocks": [
+   { "type": "list", "title": "Proqramda nələr var?", "items": ["Vizual və eşitmə yaddaşı üçün oyunlar", "Söz, rəqəm və şəkil ardıcıllıqları", "Assosiasiya və obraz texnikaları", "Diqqəti uzun müddət saxlamaq məşqləri", "Məktəb dərslərinə tətbiq"] }
+  ]
+ },
+ "logic": {
+  "name": "Məntiq dərsləri", "tag": "1–9-cu sinif",
+  "headline": "Uşaqların düşünmə qabiliyyətini inkişaf etdirən təhsil proqramı",
+  "summary": "Hazır cavablar yox: düzgün düşünməyi, sual verməyi və cavabını məntiqlə əsaslandırmağı öyrədirik.",
+  "highlights": ["Analitik düşünmə və problem həlli", "Lisey, gimnaziya və olimpiadalara hazırlıq", "Həftədə 2 dərs, 1 saat"],
+  "intro": ["Məntiq dərsləri uşaqların yalnız riyazi biliklərini deyil, düşünmə, analiz etmə, müqayisə aparma, nəticə çıxarma və problemləri müstəqil həll etmə bacarıqlarını inkişaf etdirən xüsusi tədris proqramıdır.", "Bright Minds Academy-də məntiq dərslərinin əsas məqsədi uşaqlara hazır cavabları öyrətmək deyil, düzgün düşünməyi, sual verməyi və öz cavablarını məntiqlə əsaslandırmağı öyrətməkdir."],
+  "blocks": [
+   { "type": "cards", "title": "Məntiq dərsləri uşaqlara nə qazandırır?", "items": [
+    { "t": "Analitik düşünmə", "d": "Məlumatları təhlil etmək, hadisələr arasında əlaqə qurmaq və düzgün nəticəyə gəlmək." },
+    { "t": "Diqqət və konsentrasiya", "d": "Diqqəti bir nöqtəyə yönəltmək, detalları görmək və tapşırıqları diqqətlə yerinə yetirmək." },
+    { "t": "Problem həll etmə", "d": "Qarşıya çıxan çətinliklərə müxtəlif yanaşmalar tapmaq və həll yolları düşünmək." },
+    { "t": "Məkan təfəkkürü", "d": "Fiqurları tanımaq, təsəvvür etmək, istiqamətləri müəyyənləşdirmək və vizual əlaqələr qurmaq." },
+    { "t": "Müstəqil qərarvermə", "d": "Öz fikrini ifadə etmək, cavabını əsaslandırmaq və sərbəst düşünmək." }
+   ] },
+   { "type": "table", "title": "Dərslərimizdə hansı mövzular tədris olunur?", "items": [
+    { "k": "Ədədi məntiq", "v": "Ədədi ardıcıllıqlar, qanunauyğunluqlar" },
+    { "k": "Fiqurlu məntiq", "v": "Fiqurlar, simmetriya, uyğunluqlar" },
+    { "k": "Vizual məntiq", "v": "Şəkillər üzrə analiz və müqayisə" },
+    { "k": "Riyazi məntiq", "v": "Məntiqi məsələlər və hesablamalar" },
+    { "k": "Sözlü məntiq", "v": "Söz əlaqələri, analogiyalar" },
+    { "k": "Ardıcıllıq", "v": "Hadisələrin düzgün sıralanması" },
+    { "k": "Məkan məntiqi", "v": "İstiqamət, çevrilmə və təsəvvür" },
+    { "k": "Problem həlli", "v": "Çoxmərhələli tapşırıqlar" }
+   ] },
+   { "type": "cards", "title": "Kimlər üçün nəzərdə tutulub?", "lead": "Proqram 1–9-cu sinif şagirdləri üçün nəzərdə tutulub.", "items": [
+    { "t": "1–3-cü siniflər", "d": "İlkin məntiqi düşünmə, sadə ardıcıllıqlar, fiqurlar və müqayisələr." },
+    { "t": "4–6-cı siniflər", "d": "Analitik təfəkkür, riyazi məntiq, mürəkkəb məsələlər." },
+    { "t": "7–9-cu siniflər", "d": "Çoxmərhələli məntiq, strateji düşünmə, çətin olimpiada tapşırıqları." }
+   ] },
+   { "type": "list", "title": "Hansı imtahanlara hazırlıqda kömək edir?", "items": ["Lisey və gimnaziyalara qəbul imtahanları", "Məktəbdaxili bilik yarışları", "Kangaroo beynəlxalq riyaziyyat müsabiqəsi", "Məntiq və riyaziyyat olimpiadaları", "Müxtəlif intellektual yarışlar"] },
+   { "type": "facts", "title": "Dərs proqramı", "items": [
+    { "k": "Yaş və sinif", "v": "1–9-cu sinif" }, { "k": "Dərs sayı", "v": "Həftədə 2 dəfə" }, { "k": "Dərs müddəti", "v": "1 saat" },
+    { "k": "Tədris forması", "v": "Qrup və fərdi" }, { "k": "Tədris üsulu", "v": "Nəzəri və praktiki" }, { "k": "Qiymətləndirmə", "v": "Testlər və inkişaf izlənməsi" }
+   ] },
+   { "type": "steps", "title": "Uşağın inkişafını necə ölçürük?", "items": ["İlkin səviyyə müəyyənləşdirilir.", "Şagirdin güclü və inkişaf etdirilməli tərəfləri aşkarlanır.", "Müəyyən intervallarla testlər keçirilir.", "Tapşırıqların çətinlik səviyyəsi mərhələli artırılır.", "Valideynə uşağın inkişafı haqqında məlumat verilir."] },
+   { "type": "note", "title": "Məntiq dərsləri niyə vacibdir?", "text": "Çünki gələcəkdə uğur qazanmaq üçün yalnız məlumatlı olmaq kifayət etmir. İnsan öyrəndiyi məlumatı təhlil etməyi, düzgün qərar verməyi və qarşılaşdığı problemlərə həll yolu tapmağı bacarmalıdır." }
+  ]
+ },
+ "reading": {
+  "name": "Sürətli oxu və oxuyub-anlama", "tag": "2 aylıq uşaq proqramı",
+  "headline": "Sürətli oxuyan deyil, oxuduğunu anlayan nəsil yetişdiririk!",
+  "summary": "Düzgün və sürətli oxu vərdişi, oxuduğunu anlamaq, yadda saxlamaq və təhlil etmək.",
+  "highlights": ["Oxu texnikası və sürət", "Oxuyub-anlama və təhlil", "Yaddaş və diqqət"],
+  "intro": ["Proqramın məqsədi uşaqlarda düzgün və sürətli oxu vərdişlərini formalaşdırmaq, oxuduqlarını anlamaq, yadda saxlamaq və məlumatı təhlil etmək bacarıqlarını inkişaf etdirməkdir.", "Proqram 2 ay müddətində nəzəri və praktiki məşğələlər əsasında təşkil olunur."],
+  "blocks": [
+   { "type": "curriculum", "title": "Həftəlik proqram", "months": [
+    { "t": "I ay: Oxu texnikası və oxu bacarığının inkişafı", "weeks": [
+     { "t": "İlkin qiymətləndirmə və oxu səviyyəsi", "items": ["Şagirdin ilkin oxu səviyyəsinin müəyyənləşdirilməsi", "Oxu sürətinin yoxlanılması", "Düzgün tələffüz və artikulyasiya çalışmaları", "Hərf, heca və sözlərin oxunması", "Fərdi inkişaf istiqamətinin müəyyən edilməsi"] },
+     { "t": "Sürətli oxu texnikaları", "items": ["Hecalarla oxu məşqləri", "Sözləri bütöv görərək oxuma", "Söz tanıma sürətinin artırılması", "Görmə diqqətinin inkişafı", "Oxu zamanı fasilələrin azaldılması"] },
+     { "t": "Görmə sahəsinin genişləndirilməsi", "items": ["Söz qruplarının oxunması", "Sətir üzrə göz hərəkətlərinin inkişafı", "Söz və ifadələrin sürətli tanınması", "Diqqət və vizual qavrama çalışmaları", "Göz koordinasiyası məşqləri"] },
+     { "t": "Axıcı və ifadəli oxu", "items": ["Mətnlərin düzgün intonasiya ilə oxunması", "Durğu işarələrinə uyğun oxu", "Sürət və düzgünlüyün balanslaşdırılması", "Söz və cümlələrin ifadəli oxunması", "Mətn üzərində praktiki çalışmalar"] }
+    ] },
+    { "t": "II ay: Oxuyub-anlama, yaddaş və təhlil", "weeks": [
+     { "t": "Oxuyub-anlama bacarığı", "items": ["Mətnin əsas fikrinin müəyyən edilməsi", "Oxunan mətn üzrə sualların cavablandırılması", "Mətnin məzmununun izahı", "Hadisələrin ardıcıllığının müəyyənləşdirilməsi", "Əsas və köməkçi məlumatların fərqləndirilməsi"] },
+     { "t": "Yaddaşın inkişafı", "items": ["Oxunan məlumatların yadda saxlanılması", "Mətn üzrə yaddaş çalışmaları", "Söz və cümlələrin yadda saxlanılması", "Qısa müddətli yaddaş məşqləri", "Oxunan məlumatın təkrar danışılması"] },
+     { "t": "Analitik oxu və düşünmə", "items": ["Mətn üzrə nəticə çıxarma", "Səbəb-nəticə əlaqələrinin müəyyən edilməsi", "Mətnə uyğun başlıq seçilməsi", "Mətnin davamını təxmin etmə", "Tənqidi və yaradıcı düşünmə çalışmaları"] },
+     { "t": "Yekun oxu və qiymətləndirmə", "items": ["Sürətli oxu üzrə yekun test", "Oxuyub-anlama tapşırıqları", "Mətnin sərbəst danışılması", "İlkin və yekun nəticələrin müqayisəsi", "Şagirdin inkişaf hesabatının hazırlanması"] }
+    ] }
+   ] },
+   { "type": "list", "title": "Proqramın sonunda uşaq hansı bacarıqları əldə edəcək?", "items": ["Daha axıcı və düzgün oxumaq", "Sözləri daha tez tanımaq", "Oxu zamanı diqqəti qorumaq", "Oxuduğu mətni anlamaq", "Mətnin əsas fikrini müəyyən etmək", "Oxuduqlarını yadda saxlamaq", "Məzmunu sərbəst şəkildə danışmaq", "Oxuduqları əsasında nəticə çıxarmaq"] },
+   { "type": "facts", "title": "Tədris modeli", "items": [
+    { "k": "Proqram müddəti", "v": "2 ay" }, { "k": "Hədəf qrup", "v": "Uşaqlar" }, { "k": "Tədris forması", "v": "Qrup və fərdi" },
+    { "k": "Tədris metodu", "v": "Nəzəri və praktiki" }, { "k": "Qiymətləndirmə", "v": "İlkin və yekun test" }, { "k": "Əlavə material", "v": "Oxu mətnləri və iş vərəqləri" }
+   ] },
+   { "type": "note", "title": "Bright Minds Academy-nin fərqli yanaşması", "text": "Bizim üçün sürətli oxu yalnız çox söz oxumaq demək deyil. Əsas məqsəd uşağın oxuduğunu anlaması, yadda saxlaması və düşünərək təhlil etməsidir.", "formula": "Sürətli oxu + Oxuyub-anlama + Yaddaş + Diqqət = Şüurlu oxu bacarığı" }
+  ]
+ },
+ "handwriting": {
+  "name": "Xətt təlimi", "tag": "2 ay · 16 dərs",
+  "headline": "Səliqəli yazı: düzgün vərdiş, gözəl xətt, özünəinam!",
+  "summary": "Düzgün, oxunaqlı və səliqəli yazı bacarığı. Hər dərsin öz metodikası var.",
+  "highlights": ["Hərflərin düzgün yazılışı və birləşdirilməsi", "Əl və barmaq motorikasının inkişafı", "Həftədə 2 dərs"],
+  "intro": ["Xətt təlimi uşaqlarda düzgün, oxunaqlı və səliqəli yazı bacarıqlarının formalaşdırılması üçün hazırlanmış 2 aylıq xüsusi tədris proqramıdır.", "Proqram həftədə 2 dəfə keçirilir. Hər dərsin özünəməxsus metodikası və praktiki çalışma sistemi var."],
+  "blocks": [
+   { "type": "list", "title": "Proqramın əsas məqsədləri", "items": ["Səliqəli və oxunaqlı yazı vərdişini formalaşdırmaq", "Hərflərin düzgün yazılışını öyrətmək", "Hərflərin ölçü və formasını qorumaq", "Sözlər və hərflər arasında düzgün məsafə saxlamaq", "Dəftər üzərində düzgün yerləşdirmə bacarığını inkişaf etdirmək", "Yazı sürətini və yazı keyfiyyətini artırmaq", "Əl və barmaq motorikasını inkişaf etdirmək"] },
+   { "type": "curriculum", "title": "Həftəlik proqram", "months": [
+    { "t": "I ay: Yazı bacarığının formalaşdırılması", "weeks": [
+     { "t": "İlkin yazı bacarıqları", "items": ["İlkin yazı səviyyəsinin müəyyən edilməsi", "Düzgün oturuş və dəftər mövqeyi", "Qələmin düzgün tutulması", "Əl və barmaq hərəkətlərinin inkişafı", "İlkin qrafik çalışmalar"] },
+     { "t": "Hərf elementlərinin yazılması", "items": ["Xətt və qövs çalışmaları", "Dairəvi və düz elementlər", "Hərf hissələrinin düzgün formalaşdırılması", "Yazı istiqamətinin öyrədilməsi"] },
+     { "t": "Hərflərin yazılması", "items": ["Kiçik hərflərin yazılması", "Böyük hərflərin yazılması", "Hərflərin ölçü və formasının qorunması", "Hərflərin sətirdə düzgün yerləşdirilməsi"] },
+     { "t": "Hərflərin birləşdirilməsi", "items": ["Hərflərin düzgün birləşdirilməsi", "Heca və sözlərin yazılması", "Hərflər arasında məsafənin qorunması", "Səliqəli yazı məşqləri"] }
+    ] },
+    { "t": "II ay: Səliqəli və axıcı yazı", "weeks": [
+     { "t": "Söz və cümlələrin yazılması", "items": ["Sözlərin düzgün yazılması", "Cümlə quruluşu üzrə yazı çalışmaları", "Sözlərarası məsafənin qorunması", "Yazı formasının sabitləşdirilməsi"] },
+     { "t": "Mətn üzərində iş", "items": ["Kiçik mətnlərin köçürülməsi", "Diktə çalışmaları", "Mətnin səliqəli yazılması", "Yazı zamanı səhvlərin müəyyənləşdirilməsi"] },
+     { "t": "Yazı sürəti və keyfiyyəti", "items": ["Vaxt çərçivəsində yazı çalışmaları", "Yazı sürətinin tədricən artırılması", "Hərflərin formasının qorunması", "Səliqə və sürət balansının yaradılması"] },
+     { "t": "Yekun qiymətləndirmə", "items": ["İlkin və yekun yazı nümunələrinin müqayisəsi", "Sərbəst yazı çalışmaları", "Diktə və köçürmə tapşırıqları", "Şagirdin inkişaf səviyyəsinin qiymətləndirilməsi"] }
+    ] }
+   ] },
+   { "type": "list", "title": "Hər dərsin öz metodikası var", "lead": "Təlim zamanı uşaqlar yalnız hərfləri təkrar yazmırlar. Hər dərs xüsusi metodika əsasında qurulur:", "items": ["Əl motorikasını inkişaf etdirən çalışmalar", "Hərf elementlərinin öyrədilməsi", "Xüsusi xətt və yazı məşqləri", "Söz və cümlə yazı praktikası", "Fərdi səhvlərin təhlili və düzəldilməsi"] },
+   { "type": "facts", "title": "Tədris modeli", "items": [
+    { "k": "Proqram müddəti", "v": "2 ay" }, { "k": "Dərs sayı", "v": "Həftədə 2 dəfə" }, { "k": "Ümumi dərs sayı", "v": "16 dərs" },
+    { "k": "Tədris forması", "v": "Qrup və fərdi" }, { "k": "Metodika", "v": "Hər dərsə xüsusi metodika" }, { "k": "Qiymətləndirmə", "v": "İlkin və yekun nəticə" }
+   ] },
+   { "type": "note", "title": "Proqramın sonunda gözlənilən nəticə", "text": "Uşaq hərfləri daha düzgün formalaşdırmağı, söz və cümlələri səliqəli yazmağı, dəftər qaydalarına əməl etməyi və yazı zamanı əl hərəkətlərini daha yaxşı idarə etməyi öyrənir." }
+  ]
+ },
+ "teacherLogic": {
+  "name": "Məntiq müəllimi hazırlığı", "tag": "3 aylıq peşəkar proqram",
+  "headline": "Məntiq fənnini tədris etməyi öyrənin",
+  "summary": "Məntiqin tədrisi metodikası, müxtəlif yaş qrupları ilə iş və müstəqil dərs aparma bacarığı.",
+  "highlights": ["Başlanğıcdan irəli səviyyəyə", "Praktiki dərs təcrübəsi", "Dərs planları və metodik materiallar"],
+  "intro": ["Proqramın məqsədi iştirakçılara məntiq fənninin tədrisi metodikasını öyrətmək, müxtəlif yaş qrupları ilə işləmək, məntiq tapşırıqlarını izah etmək və müstəqil dərs aparmaq bacarığı qazandırmaqdır.", "Proqram 3 ay müddətində nəzəri və praktiki hazırlıq əsasında təşkil olunur."],
+  "blocks": [
+   { "type": "curriculum", "title": "Həftəlik proqram", "months": [
+    { "t": "I ay: Məntiqin əsasları və tədris metodikası", "weeks": [
+     { "t": "Məntiq elminə giriş", "items": ["Məntiq anlayışı və onun əsas prinsipləri", "Məntiqi düşünmənin formalaşması", "Uşaqlarda analitik təfəkkürün inkişafı", "Məntiq dərslərinin məqsəd və vəzifələri", "Yaş qruplarına uyğun tədris yanaşmaları"] },
+     { "t": "Ədədi məntiq", "items": ["Ədədi ardıcıllıqlar", "Ədədlər arasında qanunauyğunluqlar", "Buraxılmış ədədlərin tapılması", "Artan və azalan ardıcıllıqlar", "Riyazi məntiq məsələləri"] },
+     { "t": "Fiqurlu və vizual məntiq", "items": ["Həndəsi fiqurlar", "Fiqurların müqayisəsi", "Fiqurlarda qanunauyğunluqlar", "Simmetriya və güzgü əksi", "Şəkillərin tamamlanması"] },
+     { "t": "Müəllim üçün metodika", "items": ["Dərsin planlaşdırılması", "Mövzunun şagirdə izah edilməsi", "Tapşırıqların çətinlik səviyyəsinə görə seçilməsi", "Dərs zamanı interaktiv metodlardan istifadə", "İlk nümunə dərsin hazırlanması"] }
+    ] },
+    { "t": "II ay: Məntiqin irəli səviyyəsi", "weeks": [
+     { "t": "Məkan məntiqi", "items": ["Məkan və istiqamət anlayışları", "Fiqurların çevrilməsi", "Fiqurların birləşdirilməsi və ayrılması", "Kub və həcmli fiqurlar", "Məkan təfəkkürünün inkişafı"] },
+     { "t": "Sözlü məntiq", "items": ["Sözlər arasında əlaqələr", "Analogiyalar", "Oxşarlıq və fərqlilik", "Artıq olan sözün müəyyənləşdirilməsi", "Mətn üzrə məntiqi nəticə çıxarma"] },
+     { "t": "Riyazi və analitik məntiq", "items": ["Məntiqi məsələlərin həlli", "Müqayisə və təsnifat", "Cədvəl və sxemlərlə işləmək", "Çoxmərhələli məsələlər", "Müxtəlif həll üsullarının öyrədilməsi"] },
+     { "t": "Olimpiada məntiqi", "items": ["Kangaroo tipli tapşırıqlar", "Lisey və gimnaziya qəbul sualları", "Olimpiada səviyyəli məsələlər", "Vaxt məhdudiyyətində tapşırıqların həlli", "Çətin sualların izah metodikası"] }
+    ] },
+    { "t": "III ay: Praktiki müəllimlik və dərs aparma", "weeks": [
+     { "t": "Dərsin təşkili", "items": ["Dərsin giriş, əsas və yekun mərhələləri", "Şagirdlərin səviyyəsinə uyğun tapşırıqların seçilməsi", "Qrup və fərdi dərslərin aparılması", "Sinifdə diqqətin idarə olunması", "Şagird motivasiyasının artırılması"] },
+     { "t": "Praktiki müəllim hazırlığı", "items": ["Hazır dərs planlarının hazırlanması", "İş vərəqlərinin tərtibi", "Test və qiymətləndirmə materiallarının hazırlanması", "Şagirdlərin bilik səviyyəsinin yoxlanılması", "Müəllim tərəfindən nümunə dərsin keçirilməsi"] },
+     { "t": "Sərbəst dərs təcrübəsi", "items": ["Müəllim namizədlərinin dərs aparması", "Müxtəlif mövzuların izahı", "Şagirdlərlə praktiki iş", "Müəllimin dərs metodikasının qiymətləndirilməsi", "Səhvlərin təhlili və düzəldilməsi"] },
+     { "t": "Yekun qiymətləndirmə", "items": ["Nəzəri bilik imtahanı", "Praktiki tapşırıqlar", "Müstəqil dərs təqdimatı", "Dərs planının müdafiəsi", "Yekun müəllimlik bacarığının qiymətləndirilməsi"] }
+    ] }
+   ] },
+   { "type": "list", "title": "Proqramın sonunda müəllim namizədi nə bacaracaq?", "items": ["1–9-cu siniflər üçün məntiq dərsləri təşkil etmək", "Müxtəlif səviyyəli məntiq tapşırıqlarını izah etmək", "Öz dərs proqramını və iş vərəqlərini hazırlamaq", "Lisey, gimnaziya və olimpiada hazırlığı aparmaq", "Şagirdlərin inkişafını qiymətləndirmək", "Sərbəst şəkildə məntiq müəllimi kimi fəaliyyət göstərmək"] },
+   { "type": "facts", "title": "Tədris proqramının ümumi modeli", "items": [
+    { "k": "Müddət", "v": "3 ay" }, { "k": "Tədris istiqaməti", "v": "Nəzəri + praktiki" }, { "k": "Həftəlik proqram", "v": "1 mövzu bloku" },
+    { "k": "Səviyyə", "v": "Başlanğıc – irəli" }, { "k": "Yekun", "v": "Nəzəri və praktiki imtahan" }, { "k": "Əlavə", "v": "Dərs planı və metodik materiallar" }
+   ] }
+  ]
+ },
+ "teacherReading": {
+  "name": "Sürətli oxu müəllimi hazırlığı", "tag": "2 aylıq proqram",
+  "headline": "Hazır tədris vəsaitləri ilə müəllim hazırlığı",
+  "summary": "Müəllim namizədlərinə dərslərin keçirilməsi üçün hazır tədris vəsaitləri təqdim olunur.",
+  "highlights": ["Hazır dərs vəsaitləri və iş vərəqləri", "Oxuyub-anlama mətnləri və testlər", "Metodik göstərişlər və dərs planları"],
+  "intro": ["Bright Minds Academy-nin 2 aylıq Sürətli Oxu Müəllim Hazırlığı proqramında müəllim namizədlərinə dərslərin keçirilməsi üçün hazır tədris vəsaitləri təqdim olunur."],
+  "blocks": [
+   { "type": "list", "title": "Proqrama daxildir", "items": ["Sürətli oxu üzrə hazır dərs vəsaitləri", "Mövzular üzrə iş vərəqləri", "Söz və heca oxu materialları", "Görmə sahəsinin inkişafı üçün çalışmalar", "Diqqət və yaddaş tapşırıqları", "Oxuyub-anlama mətnləri", "Mətn üzrə suallar və testlər", "Müəllim üçün metodik göstərişlər", "Dərs planları və praktiki tapşırıqlar"] },
+   { "type": "note", "title": "Əsas üstünlük", "text": "Müəllim namizədi dərs materiallarını sıfırdan hazırlamaq məcburiyyətində qalmır. Təqdim olunan hazır vəsaitlər əsasında dərsləri planlaşdırmağı və tətbiq etməyi öyrənir." }
+  ]
+ }
+}

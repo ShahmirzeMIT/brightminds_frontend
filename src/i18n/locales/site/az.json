@@ -1,0 +1,306 @@
+{
+  "nav": {
+    "home": "Ana səhifə",
+    "about": "Haqqımızda",
+    "programs": "Proqramlar",
+    "parents": "Valideynlər üçün",
+    "contact": "Əlaqə",
+    "login": "Daxil ol",
+    "openApp": "Panelə keç",
+    "trial": "Pulsuz sınaq dərsi",
+    "menu": "Menyu"
+  },
+  "footer": {
+    "tagline": "Uşaqlar üçün mental arifmetika, yaddaş, məntiq, sürətli oxu və xətt təlimi; müəllimlər üçün peşəkar hazırlıq.",
+    "pages": "Səhifələr",
+    "platform": "Platforma",
+    "registerParent": "Qeydiyyat",
+    "contact": "Əlaqə",
+    "rights": "Bütün hüquqlar qorunur."
+  },
+  "home": {
+    "eyebrow": "Mental arifmetika və yaddaş məktəbi",
+    "title": "Uşağınız rəqəmlərlə",
+    "titleAccent": "düşünməyi öyrənsin",
+    "lead": "Abakusla başlayıb zehində hesablamağa keçirik. Diqqət, yaddaş və özünəinam hər dərslə güclənir, siz isə irəliləyişi telefonunuzdan izləyirsiniz.",
+    "ctaPrograms": "Proqramlara bax",
+    "point1": "Kiçik qruplar",
+    "point2": "Onlayn və əyani dərslər",
+    "point3": "Valideyn üçün hesabatlar",
+    "chipTournament": "Qrup turnirləri",
+    "chipTournamentSub": "Dostlarla yarış",
+    "chipProgress": "İrəliləyiş",
+    "chipProgressSub": "Gündəlik və aylıq",
+    "benefitsTitle": "Mental arifmetika uşağa nə verir?",
+    "benefitsLead": "Məqsəd təkcə sürətli hesablamaq deyil. Uşaq diqqətini toplamağı, eşitdiyini və gördüyünü yadda saxlamağı öyrənir.",
+    "benefits": {
+      "focus": {
+        "t": "Diqqət və konsentrasiya",
+        "d": "Flash kartlarla məşq uşağı bir işə uzun müddət fokuslanmağa öyrədir."
+      },
+      "speed": {
+        "t": "Sürətli hesablama",
+        "d": "Abakus zehində canlanır və çoxrəqəmli əməlləri kağızsız edir."
+      },
+      "memory": {
+        "t": "Yaddaş",
+        "d": "Rəqəmləri və ardıcıllıqları obraz kimi yadda saxlamaq vərdişi yaranır."
+      },
+      "confidence": {
+        "t": "Özünəinam",
+        "d": "Kiçik qələbələr və turnirlər uşağın riyaziyyata marağını artırır."
+      }
+    },
+    "programsTitle": "Proqramlarımız",
+    "programsLead": "Mental arifmetikadan məntiqə, sürətli oxudan xətt təliminə: uşağın yaşına və marağına uyğun proqramlar.",
+    "stepsTitle": "Necə başlayırıq?",
+    "stepsLead": "İlk zəngdən ilk turnirə qədər, sadə dörd addım.",
+    "steps": {
+      "s1": {
+        "t": "Sınaq dərsi",
+        "d": "Formu doldurursunuz, biz zəng edib uşağınız üçün pulsuz sınaq dərsi təyin edirik."
+      },
+      "s2": {
+        "t": "Səviyyənin təyini",
+        "d": "Müəllim uşağın yaşını və bilik səviyyəsini qiymətləndirib uyğun qrupu seçir."
+      },
+      "s3": {
+        "t": "Müntəzəm dərslər",
+        "d": "Qrupda onlayn və ya əyani dərslər, arada platformada ev tapşırıqları."
+      },
+      "s4": {
+        "t": "Nəticələri izləyirsiniz",
+        "d": "Hər dərsdən sonra müəllimin hesabatı, davamiyyət və irəliləyiş qrafikləri."
+      }
+    },
+    "platformTitle": "Hər şey bir platformada",
+    "platformLead": "Şagird, müəllim və valideyn eyni sistemdə işləyir: heç nə kağızda itmir.",
+    "platform": {
+      "trainer": {
+        "t": "Onlayn trenajor",
+        "d": "Abakus qaydaları ilə flash məşqlər. Nəticələr avtomatik yoxlanır və tarixçədə saxlanır."
+      },
+      "homework": {
+        "t": "Ev tapşırıqları",
+        "d": "Müəllim tapşırıq verir, uşaq evdə yerinə yetirir, nəticə dərhal görünür."
+      },
+      "tournaments": {
+        "t": "Turnirlər",
+        "d": "Qrup daxilində və qruplar arasında yarışlar, reytinq cədvəli ilə."
+      },
+      "lessons": {
+        "t": "Dərs cədvəli",
+        "d": "Onlayn dərslər üçün bir kliklə qoşulma, əyani dərslər üçün xatırlatmalar."
+      },
+      "reports": {
+        "t": "Müəllim hesabatları",
+        "d": "Dərsdən sonra qısa rəy, foto və videolarla."
+      },
+      "materials": {
+        "t": "Materiallar",
+        "d": "Video, PDF və şəkillər: dərsdə keçilənləri evdə təkrarlamaq üçün."
+      }
+    },
+    "ctaTitle": "İlk dərs pulsuzdur",
+    "ctaText": "Uşağınızın mental arifmetikanı necə sevdiyini öz gözünüzlə görün."
+  },
+  "programs": {
+    "title": "Proqramlar",
+    "lead": "Uşaqlar üçün inkişaf proqramları və müəllimlər üçün peşəkar hazırlıq. Hər proqramın öz metodikası və nəticələrin ölçülməsi sistemi var.",
+    "ages": "{{ages}} yaş",
+    "more": "Ətraflı",
+    "formatTitle": "Dərslər necə keçir?",
+    "formatLead": "Ailəniz üçün rahat olan formatı seçin. Proqram və nəticələrin izlənməsi eynidir.",
+    "format": {
+      "online": {
+        "t": "Onlayn",
+        "d": "Zoom və ya Google Meet üzərindən. Link dərs cədvəlində görünür, bir kliklə qoşulursunuz."
+      },
+      "class": {
+        "t": "Əyani",
+        "d": "Sinifdə müəllimlə canlı dərs: uşaq abakusla əllə işləyir, müəllim yanındadır."
+      },
+      "groups": {
+        "t": "Kiçik qruplar",
+        "d": "Yaşa və səviyyəyə görə qruplar: müəllim hər uşağa vaxt ayıra bilir."
+      }
+    },
+    "faqTitle": "Tez-tez verilən suallar",
+    "faq": [
+      {
+        "q": "Uşağım riyaziyyatda zəifdir. Yenə də başlaya bilər?",
+        "a": "Bəli. Dərslər sıfırdan başlayır və uşağın səviyyəsinə uyğunlaşdırılır. Çox vaxt məhz bu uşaqlar riyaziyyata marağı yenidən tapır."
+      },
+      {
+        "q": "Abakus almaq lazımdır?",
+        "a": "Sınaq dərsində lazım deyil. Dərslərə başladıqdan sonra nəyin lazım olacağını müəllim deyəcək."
+      },
+      {
+        "q": "Evdə nə qədər məşq etmək lazımdır?",
+        "a": "Gündə qısa məşq kifayətdir. Ev tapşırıqları platformada olur, nəticələri siz də görürsünüz."
+      },
+      {
+        "q": "Uşağımın irəliləyişini necə izləyə bilərəm?",
+        "a": "Valideyn panelində gündəlik və aylıq nəticələr, davamiyyət, müəllim hesabatları və bildirişlər var."
+      },
+      {
+        "q": "Sınaq dərsi həqiqətən pulsuzdur?",
+        "a": "Bəli. Formu doldurun, sizinlə əlaqə saxlayıb uyğun vaxtı razılaşdıracağıq."
+      }
+    ],
+    "ctaTitle": "Hansı proqramın uyğun olduğunu bilmirsiniz?",
+    "ctaText": "Sınaq dərsində müəllim uşağınızla tanış olub tövsiyə verəcək.",
+    "kidsTitle": "Uşaqlar üçün",
+    "kidsLead": "Diqqət, düşünmə, oxu və yazı bacarıqlarını inkişaf etdirən proqramlar.",
+    "teachersTitle": "Müəllim hazırlığı",
+    "teachersLead": "Məntiq və sürətli oxu üzrə müəllim olmaq istəyənlər üçün peşəkar proqramlar.",
+    "week": "Həftə {{n}}",
+    "enroll": "Proqrama yazılın",
+    "enrollTeacher": "Hazırlığa yazılın",
+    "all": "Bütün proqramlar",
+    "audience": {
+      "kids": "Uşaqlar üçün",
+      "teachers": "Müəllimlər üçün"
+    },
+    "teacherCtaTitle": "Müəllim olmaq istəyirsiniz?",
+    "teacherCtaText": "Müraciət göndərin, proqram, qrafik və qiymətlər barədə ətraflı məlumat verək."
+  },
+  "about": {
+    "title": "BrightMinds haqqında",
+    "lead": "Biz uşaqlara rəqəmlərdən qorxmamağı, diqqətini toplamağı və öz bacarığına inanmağı öyrədirik.",
+    "storyTitle": "Missiyamız",
+    "story1": "Bright Minds Academy uşaqlar üçün mental arifmetika, yaddaş, məntiq, sürətli oxu və xətt təlimi akademiyasıdır. Məqsədimiz öyrənməyi əzbər qayda kimi yox, maraqlı oyun kimi qurmaqdır.",
+    "story2": "Dərsləri müasir platforma ilə birləşdiririk: müəllim tapşırıq verir, uşaq məşq edir, valideyn nəticəni görür. Beləliklə dərsdə başlayan iş evdə davam edir.",
+    "method": {
+      "m1": {
+        "t": "Abakusla hesablama",
+        "d": "Muncuqları əllə hərəkət etdirərək ədədin quruluşunu anlamaq."
+      },
+      "m2": {
+        "t": "Zehində abakus",
+        "d": "Abakusu təsəvvür edərək kağızsız və alətsiz hesablamaq."
+      },
+      "m3": {
+        "t": "Sürət və dəqiqlik",
+        "d": "Flash kartlar, tapşırıqlar və turnirlərlə vərdişi möhkəmləndirmək."
+      }
+    },
+    "valuesTitle": "Dəyərlərimiz",
+    "valuesLead": "Hər dərsdə əməl etdiyimiz prinsiplər.",
+    "values": {
+      "v1": {
+        "t": "Hər uşağa diqqət",
+        "d": "Kiçik qruplar və fərdi yanaşma: heç kim geridə qalmır."
+      },
+      "v2": {
+        "t": "Görünən irəliləyiş",
+        "d": "Nəticələr ölçülür və qrafiklərdə göstərilir, təxmin edilmir."
+      },
+      "v3": {
+        "t": "Valideynlə açıqlıq",
+        "d": "Dərsdə nə baş verdiyini hər zaman bilirsiniz."
+      },
+      "v4": {
+        "t": "Təhlükəsiz mühit",
+        "d": "Uşaq məlumatları qorunur, yalnız aid olan şəxslər görür."
+      }
+    },
+    "teachersTitle": "Müəllimlərimiz",
+    "teachersText": "Müəllimlərimiz mental arifmetika metodikası üzrə hazırlıq keçib və uşaqlarla işləməyi sevirlər.",
+    "teachersPoints": [
+      "Metodika üzrə hazırlıq",
+      "Hər dərsdən sonra valideynə hesabat",
+      "Uşağın tempinə uyğun yanaşma"
+    ],
+    "ctaTitle": "Bizimlə tanış olun",
+    "ctaText": "Pulsuz sınaq dərsinə gəlin, müəllimlə və metodla yaxından tanış olun."
+  },
+  "parents": {
+    "title": "Valideynlər üçün",
+    "lead": "Uşağınızın dərslərini, nəticələrini və ödənişlərini bir yerdən izləyin. Hər şey telefonunuzda.",
+    "features": {
+      "progress": {
+        "t": "Gündəlik və aylıq nəticələr",
+        "d": "Sürət və dəqiqlik qrafikləri: uşağın necə irəlilədiyini görürsünüz."
+      },
+      "reports": {
+        "t": "Foto və video hesabatlar",
+        "d": "Müəllim dərsdən sonra rəy yazır, foto və video əlavə edir."
+      },
+      "attendance": {
+        "t": "Davamiyyət",
+        "d": "Hansı dərsdə iştirak etdiyi, hansını buraxdığı bir baxışda."
+      },
+      "payments": {
+        "t": "Ödənişlər",
+        "d": "Aylıq ödənişlər və borc vəziyyəti: nəyin ödəndiyi aydın görünür."
+      },
+      "notifications": {
+        "t": "Bildirişlər",
+        "d": "Yeni dərs, tapşırıq, turnir və elanlardan dərhal xəbər tutun."
+      },
+      "children": {
+        "t": "Bir hesabda bir neçə uşaq",
+        "d": "Bütün uşaqlarınızı bir valideyn hesabından idarə edin."
+      }
+    },
+    "accountTitle": "Uşağın öz hesabı",
+    "accountText": "Uşaq hesabını valideyn yaradır. İstəsəniz, uşaq ev tapşırıqları və məşqlər üçün öz hesabı ilə daxil ola bilər.",
+    "accountPoints": [
+      "Uşaq hesabını siz yaradırsınız",
+      "Uşaq üçün ayrıca giriş (istəyə bağlı)",
+      "Uşaq yalnız öz nəticələrini görür"
+    ],
+    "preview": {
+      "speed": "Hesablama sürəti",
+      "accuracy": "Dəqiqlik",
+      "homework": "Ev tapşırıqları",
+      "reportTitle": "Yeni hesabat",
+      "reportText": "Müəllim bugünkü dərs haqqında rəy yazdı"
+    },
+    "ctaTitle": "Valideyn hesabını yaradın",
+    "ctaText": "Qeydiyyat bir dəqiqə çəkir. Sonra uşağınızı əlavə edin.",
+    "register": "Qeydiyyatdan keç"
+  },
+  "contact": {
+    "title": "Əlaqə",
+    "lead": "Pulsuz sınaq dərsinə yazılın və ya sualınızı göndərin. Sizinlə qısa zamanda əlaqə saxlayacağıq.",
+    "detailsTitle": "Bizimlə əlaqə",
+    "detailsLead": "Zəng edin, yazın və ya formu doldurun.",
+    "phone": "Telefon",
+    "email": "E-poçt",
+    "address": "Ünvan",
+    "whatsappWrite": "WhatsApp-da yazın",
+    "formTitle": "Pulsuz sınaq dərsinə yazılın",
+    "formLead": "Məlumatlarınızı qoyun, administrator sizə zəng edəcək.",
+    "parentName": "Valideynin adı",
+    "childAge": "Uşağın yaşı",
+    "program": "Proqram",
+    "programs": {
+      "mental": "Mental arifmetika",
+      "memory": "Yaddaşın inkişafı",
+      "logic": "Məntiq dərsləri",
+      "reading": "Sürətli oxu və oxuyub-anlama",
+      "handwriting": "Xətt təlimi",
+      "teacherLogic": "Məntiq müəllimi hazırlığı",
+      "teacherReading": "Sürətli oxu müəllimi hazırlığı",
+      "unsure": "Hələ bilmirəm"
+    },
+    "message": "Sual və ya qeyd (istəyə bağlı)",
+    "messagePh": "Məsələn: hansı günlər sizə uyğundur?",
+    "submit": "Müraciət göndər",
+    "consent": "Göndərməklə məlumatlarınızın yalnız sizinlə əlaqə üçün istifadəsinə razılıq verirsiniz.",
+    "required": "Bu xananı doldurun",
+    "phoneInvalid": "Düzgün telefon nömrəsi yazın",
+    "successTitle": "Müraciətiniz qəbul edildi!",
+    "successText": "Administratorumuz qısa zamanda sizinlə əlaqə saxlayacaq.",
+    "again": "Yeni müraciət",
+    "error": "Göndərmək alınmadı. Bir az sonra yenidən cəhd edin.",
+    "rateLimited": "Çox sayda müraciət göndərildi. Bir saat sonra yenidən cəhd edin.",
+    "groupKids": "Uşaqlar üçün",
+    "groupTeachers": "Müəllim hazırlığı",
+    "yourName": "Adınız",
+    "formTitleTeacher": "Müəllim hazırlığına yazılın",
+    "formLeadTeacher": "Məlumatlarınızı qoyun, administrator sizə zəng edib proqram barədə ətraflı danışacaq."
+  }
+}

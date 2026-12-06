@@ -1,0 +1,162 @@
+{
+ "mental": {
+  "name": "Mental arithmetic", "tag": "Abacus → mental maths",
+  "summary": "Children first learn to add and subtract on the abacus, then calculate by picturing the abacus in their mind.",
+  "highlights": ["Getting to know the abacus and direct counting", "Speed practice with flash cards", "Group tournaments and leaderboards"],
+  "intro": ["Mental arithmetic teaches calculation as a game rather than rules to memorise. What starts on the abacus gradually becomes calculating in the head, with no paper and no tools.", "Lessons are split into levels: each child moves at their own pace, and results are checked at the end of every level."],
+  "blocks": [
+   { "type": "list", "title": "What the programme covers", "items": ["Getting to know the abacus and direct counting", "The 5 and 10 rules (\"little friends\" and \"big friends\")", "Speed practice with flash cards", "Multi-digit numbers, multiplication and division", "Group tournaments and leaderboards"] }
+  ]
+ },
+ "memory": {
+  "name": "Memory development", "tag": "Attention and recall",
+  "summary": "Children learn to remember information through images, manage their attention and repeat what they hear in order.",
+  "highlights": ["Games for visual and auditory memory", "Association and imagery techniques", "Applying it to school subjects"],
+  "intro": ["A good memory is a skill that can be learned. Through games and special techniques, children learn to remember numbers, words and pictures as images."],
+  "blocks": [
+   { "type": "list", "title": "What the programme covers", "items": ["Games for visual and auditory memory", "Sequences of words, numbers and pictures", "Association and imagery techniques", "Exercises for sustained attention", "Applying it to school subjects"] }
+  ]
+ },
+ "logic": {
+  "name": "Logic lessons", "tag": "Grades 1–9",
+  "headline": "A programme that develops children's thinking skills",
+  "summary": "Not ready-made answers: we teach children to think clearly, ask questions and back up their answers with reasoning.",
+  "highlights": ["Analytical thinking and problem solving", "Preparation for lyceum, gymnasium and olympiads", "2 lessons a week, 1 hour each"],
+  "intro": ["Logic lessons are a special programme that develops not only children's maths knowledge but also their ability to think, analyse, compare, draw conclusions and solve problems on their own.", "At Bright Minds Academy the aim of logic lessons is not to teach ready-made answers, but to teach children to think correctly, ask questions and justify their answers logically."],
+  "blocks": [
+   { "type": "cards", "title": "What do logic lessons give children?", "items": [
+    { "t": "Analytical thinking", "d": "Analysing information, linking events and reaching the right conclusion." },
+    { "t": "Attention and focus", "d": "Focusing on one point, noticing details and completing tasks carefully." },
+    { "t": "Problem solving", "d": "Finding different approaches to difficulties and thinking through solutions." },
+    { "t": "Spatial thinking", "d": "Recognising and imagining shapes, finding directions and building visual connections." },
+    { "t": "Independent decisions", "d": "Expressing their own opinion, justifying their answer and thinking freely." }
+   ] },
+   { "type": "table", "title": "Topics we teach", "items": [
+    { "k": "Number logic", "v": "Number sequences and patterns" },
+    { "k": "Shape logic", "v": "Shapes, symmetry, matching" },
+    { "k": "Visual logic", "v": "Analysing and comparing pictures" },
+    { "k": "Mathematical logic", "v": "Logic problems and calculations" },
+    { "k": "Verbal logic", "v": "Word relationships, analogies" },
+    { "k": "Sequencing", "v": "Putting events in the right order" },
+    { "k": "Spatial logic", "v": "Direction, rotation and visualisation" },
+    { "k": "Problem solving", "v": "Multi-step tasks" }
+   ] },
+   { "type": "cards", "title": "Who is it for?", "lead": "The programme is designed for pupils in grades 1–9.", "items": [
+    { "t": "Grades 1–3", "d": "First steps in logical thinking, simple sequences, shapes and comparisons." },
+    { "t": "Grades 4–6", "d": "Analytical thinking, mathematical logic, more complex problems." },
+    { "t": "Grades 7–9", "d": "Multi-step logic, strategic thinking, hard olympiad tasks." }
+   ] },
+   { "type": "list", "title": "Which exams does it help prepare for?", "items": ["Lyceum and gymnasium entrance exams", "School knowledge competitions", "The Kangaroo international maths competition", "Logic and maths olympiads", "Various intellectual competitions"] },
+   { "type": "facts", "title": "Course details", "items": [
+    { "k": "Age and grade", "v": "Grades 1–9" }, { "k": "Lessons", "v": "Twice a week" }, { "k": "Lesson length", "v": "1 hour" },
+    { "k": "Format", "v": "Group and individual" }, { "k": "Method", "v": "Theory and practice" }, { "k": "Assessment", "v": "Tests and progress tracking" }
+   ] },
+   { "type": "steps", "title": "How do we measure progress?", "items": ["We determine the starting level.", "We identify the child's strengths and areas to develop.", "Tests are held at regular intervals.", "Task difficulty is increased step by step.", "Parents are kept informed about their child's progress."] },
+   { "type": "note", "title": "Why do logic lessons matter?", "text": "Because being well-informed is not enough to succeed in the future. People must be able to analyse what they learn, make the right decisions and find solutions to the problems they face." }
+  ]
+ },
+ "reading": {
+  "name": "Speed reading and comprehension", "tag": "2-month children's programme",
+  "headline": "We raise a generation that understands what it reads, not just reads fast!",
+  "summary": "Correct, fluent reading habits plus understanding, remembering and analysing what was read.",
+  "highlights": ["Reading technique and speed", "Comprehension and analysis", "Memory and attention"],
+  "intro": ["The programme aims to build correct and fast reading habits in children and to develop their ability to understand, remember and analyse what they read.", "It runs for 2 months and combines theory with practical sessions."],
+  "blocks": [
+   { "type": "curriculum", "title": "Week by week", "months": [
+    { "t": "Month 1: Reading technique and reading skills", "weeks": [
+     { "t": "Initial assessment and reading level", "items": ["Determining the pupil's starting reading level", "Checking reading speed", "Pronunciation and articulation exercises", "Reading letters, syllables and words", "Setting an individual development path"] },
+     { "t": "Speed reading techniques", "items": ["Syllable reading drills", "Reading words as a whole", "Faster word recognition", "Developing visual attention", "Fewer pauses while reading"] },
+     { "t": "Widening the field of vision", "items": ["Reading groups of words", "Eye movement along the line", "Fast recognition of words and phrases", "Attention and visual perception exercises", "Eye coordination drills"] },
+     { "t": "Fluent and expressive reading", "items": ["Reading texts with the right intonation", "Reading according to punctuation", "Balancing speed and accuracy", "Expressive reading of words and sentences", "Practical work with texts"] }
+    ] },
+    { "t": "Month 2: Comprehension, memory and analysis", "weeks": [
+     { "t": "Reading comprehension", "items": ["Finding the main idea of a text", "Answering questions about the text", "Explaining the content", "Putting events in order", "Telling main information from supporting details"] },
+     { "t": "Memory development", "items": ["Remembering what was read", "Memory exercises on texts", "Remembering words and sentences", "Short-term memory drills", "Retelling what was read"] },
+     { "t": "Analytical reading and thinking", "items": ["Drawing conclusions from a text", "Finding cause and effect", "Choosing a title for a text", "Predicting how a text continues", "Critical and creative thinking exercises"] },
+     { "t": "Final reading and assessment", "items": ["Final speed reading test", "Comprehension tasks", "Retelling a text freely", "Comparing starting and final results", "Preparing the pupil's progress report"] }
+    ] }
+   ] },
+   { "type": "list", "title": "What skills will the child gain?", "items": ["Reading more fluently and correctly", "Recognising words faster", "Staying focused while reading", "Understanding the text", "Finding the main idea of a text", "Remembering what they read", "Retelling the content in their own words", "Drawing conclusions from what they read"] },
+   { "type": "facts", "title": "Course model", "items": [
+    { "k": "Duration", "v": "2 months" }, { "k": "For", "v": "Children" }, { "k": "Format", "v": "Group and individual" },
+    { "k": "Method", "v": "Theory and practice" }, { "k": "Assessment", "v": "Starting and final test" }, { "k": "Materials", "v": "Reading texts and worksheets" }
+   ] },
+   { "type": "note", "title": "The Bright Minds Academy approach", "text": "For us, speed reading is not just about reading more words. The real goal is for the child to understand, remember and think about what they read.", "formula": "Speed reading + Comprehension + Memory + Attention = Mindful reading" }
+  ]
+ },
+ "handwriting": {
+  "name": "Handwriting course", "tag": "2 months · 16 lessons",
+  "headline": "Neat writing: good habits, beautiful handwriting, self-confidence!",
+  "summary": "Correct, legible and neat handwriting. Every lesson has its own method.",
+  "highlights": ["Writing and joining letters correctly", "Developing hand and finger motor skills", "2 lessons a week"],
+  "intro": ["The handwriting course is a special 2-month programme designed to build correct, legible and neat writing skills in children.", "Lessons take place twice a week. Each lesson has its own method and system of practical exercises."],
+  "blocks": [
+   { "type": "list", "title": "Main goals of the programme", "items": ["Building a neat and legible writing habit", "Teaching the correct shape of letters", "Keeping letter size and shape consistent", "Keeping the right spacing between letters and words", "Placing writing correctly on the page", "Improving writing speed and quality", "Developing hand and finger motor skills"] },
+   { "type": "curriculum", "title": "Week by week", "months": [
+    { "t": "Month 1: Building writing skills", "weeks": [
+     { "t": "First writing skills", "items": ["Assessing the starting level", "Correct posture and notebook position", "Holding the pen correctly", "Hand and finger movement exercises", "First drawing exercises"] },
+     { "t": "Writing letter elements", "items": ["Line and curve exercises", "Round and straight elements", "Forming parts of letters correctly", "Learning the direction of writing"] },
+     { "t": "Writing letters", "items": ["Writing lowercase letters", "Writing capital letters", "Keeping letter size and shape", "Placing letters correctly on the line"] },
+     { "t": "Joining letters", "items": ["Joining letters correctly", "Writing syllables and words", "Keeping the spacing between letters", "Neat writing drills"] }
+    ] },
+    { "t": "Month 2: Neat and fluent writing", "weeks": [
+     { "t": "Writing words and sentences", "items": ["Writing words correctly", "Sentence writing exercises", "Keeping the spacing between words", "Making the writing style consistent"] },
+     { "t": "Working with text", "items": ["Copying short texts", "Dictation exercises", "Writing a text neatly", "Spotting mistakes while writing"] },
+     { "t": "Writing speed and quality", "items": ["Timed writing exercises", "Gradually increasing writing speed", "Keeping the shape of letters", "Balancing neatness and speed"] },
+     { "t": "Final assessment", "items": ["Comparing starting and final writing samples", "Free writing exercises", "Dictation and copying tasks", "Assessing the pupil's progress"] }
+    ] }
+   ] },
+   { "type": "list", "title": "Every lesson has its own method", "lead": "Children don't just copy letters over and over. Each lesson follows a specific method:", "items": ["Exercises that develop hand motor skills", "Learning the elements of letters", "Special line and writing drills", "Practice writing words and sentences", "Reviewing and correcting individual mistakes"] },
+   { "type": "facts", "title": "Course model", "items": [
+    { "k": "Duration", "v": "2 months" }, { "k": "Lessons", "v": "Twice a week" }, { "k": "Total lessons", "v": "16" },
+    { "k": "Format", "v": "Group and individual" }, { "k": "Method", "v": "A specific method for each lesson" }, { "k": "Assessment", "v": "Starting and final results" }
+   ] },
+   { "type": "note", "title": "Expected result", "text": "The child learns to form letters more correctly, write words and sentences neatly, follow notebook rules and control their hand movements better while writing." }
+  ]
+ },
+ "teacherLogic": {
+  "name": "Logic teacher training", "tag": "3-month professional programme",
+  "headline": "Learn to teach logic",
+  "summary": "Logic teaching methodology, working with different age groups and running lessons on your own.",
+  "highlights": ["From beginner to advanced", "Hands-on teaching practice", "Lesson plans and teaching materials"],
+  "intro": ["The programme teaches participants the methodology of teaching logic, how to work with different age groups, how to explain logic tasks and how to run lessons independently.", "It runs for 3 months and combines theory with practical training."],
+  "blocks": [
+   { "type": "curriculum", "title": "Week by week", "months": [
+    { "t": "Month 1: Logic basics and teaching methodology", "weeks": [
+     { "t": "Introduction to logic", "items": ["The concept of logic and its main principles", "How logical thinking develops", "Developing analytical thinking in children", "Aims and tasks of logic lessons", "Teaching approaches for each age group"] },
+     { "t": "Number logic", "items": ["Number sequences", "Patterns between numbers", "Finding missing numbers", "Increasing and decreasing sequences", "Mathematical logic problems"] },
+     { "t": "Shape and visual logic", "items": ["Geometric shapes", "Comparing shapes", "Patterns in shapes", "Symmetry and mirror images", "Completing pictures"] },
+     { "t": "Methodology for teachers", "items": ["Planning a lesson", "Explaining a topic to pupils", "Choosing tasks by difficulty", "Using interactive methods in class", "Preparing a first sample lesson"] }
+    ] },
+    { "t": "Month 2: Advanced logic", "weeks": [
+     { "t": "Spatial logic", "items": ["Space and direction", "Rotating shapes", "Combining and splitting shapes", "Cubes and 3D shapes", "Developing spatial thinking"] },
+     { "t": "Verbal logic", "items": ["Relationships between words", "Analogies", "Similarities and differences", "Finding the odd word out", "Drawing logical conclusions from a text"] },
+     { "t": "Mathematical and analytical logic", "items": ["Solving logic problems", "Comparison and classification", "Working with tables and diagrams", "Multi-step problems", "Teaching different solution methods"] },
+     { "t": "Olympiad logic", "items": ["Kangaroo-style tasks", "Lyceum and gymnasium entrance questions", "Olympiad-level problems", "Solving tasks against the clock", "How to explain hard questions"] }
+    ] },
+    { "t": "Month 3: Teaching in practice", "weeks": [
+     { "t": "Organising a lesson", "items": ["Opening, main and closing stages of a lesson", "Choosing tasks to suit pupils' level", "Running group and individual lessons", "Managing attention in class", "Motivating pupils"] },
+     { "t": "Practical teacher preparation", "items": ["Preparing lesson plans", "Designing worksheets", "Preparing tests and assessment materials", "Checking pupils' knowledge", "A sample lesson taught by the trainer"] },
+     { "t": "Independent teaching practice", "items": ["Teacher candidates run lessons", "Explaining different topics", "Practical work with pupils", "Assessing the candidate's teaching method", "Reviewing and correcting mistakes"] },
+     { "t": "Final assessment", "items": ["Theory exam", "Practical tasks", "Independent lesson presentation", "Defending a lesson plan", "Final assessment of teaching skills"] }
+    ] }
+   ] },
+   { "type": "list", "title": "What will the candidate be able to do?", "items": ["Run logic lessons for grades 1–9", "Explain logic tasks at different levels", "Prepare their own course plan and worksheets", "Prepare pupils for lyceum, gymnasium and olympiads", "Assess pupils' progress", "Work independently as a logic teacher"] },
+   { "type": "facts", "title": "Programme overview", "items": [
+    { "k": "Duration", "v": "3 months" }, { "k": "Approach", "v": "Theory + practice" }, { "k": "Each week", "v": "1 topic block" },
+    { "k": "Level", "v": "Beginner – advanced" }, { "k": "Final", "v": "Theory and practical exam" }, { "k": "Included", "v": "Lesson plans and teaching materials" }
+   ] }
+  ]
+ },
+ "teacherReading": {
+  "name": "Speed reading teacher training", "tag": "2-month programme",
+  "headline": "Teacher training with ready-made teaching materials",
+  "summary": "Teacher candidates receive ready-made materials for running their lessons.",
+  "highlights": ["Ready-made lesson materials and worksheets", "Comprehension texts and tests", "Teaching guidelines and lesson plans"],
+  "intro": ["In Bright Minds Academy's 2-month Speed Reading Teacher Training programme, teacher candidates receive ready-made materials for running their lessons."],
+  "blocks": [
+   { "type": "list", "title": "Included in the programme", "items": ["Ready-made speed reading lesson materials", "Worksheets for each topic", "Word and syllable reading materials", "Exercises for widening the field of vision", "Attention and memory tasks", "Reading comprehension texts", "Questions and tests on the texts", "Teaching guidelines for the teacher", "Lesson plans and practical tasks"] },
+   { "type": "note", "title": "The main advantage", "text": "Teacher candidates don't have to prepare lesson materials from scratch. They learn to plan and run lessons based on the ready-made materials provided." }
+  ]
+ }
+}

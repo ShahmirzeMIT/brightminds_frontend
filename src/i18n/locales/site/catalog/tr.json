@@ -1,0 +1,162 @@
+{
+ "mental": {
+  "name": "Zihinden aritmetik", "tag": "Abaküs → zihinden hesap",
+  "summary": "Çocuk önce abaküsle toplama ve çıkarmayı öğrenir, sonra abaküsü zihninde canlandırarak hesap yapar.",
+  "highlights": ["Abaküsle tanışma ve doğrudan hesaplama", "Flash kartlarla hız çalışmaları", "Grup turnuvaları ve sıralama"],
+  "intro": ["Zihinden aritmetik, hesaplamayı ezber kurallar olarak değil, oyun gibi öğretir. Abaküsle başlayan çalışma zamanla kâğıtsız ve araçsız zihinden hesaplamaya dönüşür.", "Dersler seviyelere ayrılır: çocuk kendi hızında ilerler, her seviyenin sonunda sonuçlar kontrol edilir."],
+  "blocks": [
+   { "type": "list", "title": "Programda neler var?", "items": ["Abaküsle tanışma ve doğrudan hesaplama", "5 ve 10 kuralları («kardeşler» ve «arkadaşlar»)", "Flash kartlarla hız çalışmaları", "Çok basamaklı sayılar, çarpma ve bölme", "Grup turnuvaları ve sıralama"] }
+  ]
+ },
+ "memory": {
+  "name": "Hafıza gelişimi", "tag": "Dikkat ve akılda tutma",
+  "summary": "Çocuk bilgiyi imgelerle hatırlamayı, dikkatini yönetmeyi ve duyduğunu sırayla tekrar etmeyi öğrenir.",
+  "highlights": ["Görsel ve işitsel hafıza oyunları", "Çağrışım ve imge teknikleri", "Okul derslerine uygulama"],
+  "intro": ["İyi bir hafıza öğrenilebilen bir beceridir. Oyunlar ve özel tekniklerle çocuk sayıları, kelimeleri ve resimleri imge olarak hatırlamayı öğrenir."],
+  "blocks": [
+   { "type": "list", "title": "Programda neler var?", "items": ["Görsel ve işitsel hafıza oyunları", "Kelime, sayı ve resim dizileri", "Çağrışım ve imge teknikleri", "Dikkati uzun süre koruma çalışmaları", "Okul derslerine uygulama"] }
+  ]
+ },
+ "logic": {
+  "name": "Mantık dersleri", "tag": "1–9. sınıf",
+  "headline": "Çocukların düşünme becerisini geliştiren eğitim programı",
+  "summary": "Hazır cevaplar değil: doğru düşünmeyi, soru sormayı ve cevabını mantıkla temellendirmeyi öğretiyoruz.",
+  "highlights": ["Analitik düşünme ve problem çözme", "Lise, kolej ve olimpiyatlara hazırlık", "Haftada 2 ders, 1 saat"],
+  "intro": ["Mantık dersleri, çocukların yalnızca matematik bilgisini değil; düşünme, analiz etme, karşılaştırma, sonuç çıkarma ve problemleri bağımsız çözme becerilerini de geliştiren özel bir eğitim programıdır.", "Bright Minds Academy'de mantık derslerinin temel amacı çocuklara hazır cevaplar öğretmek değil, doğru düşünmeyi, soru sormayı ve kendi cevaplarını mantıkla temellendirmeyi öğretmektir."],
+  "blocks": [
+   { "type": "cards", "title": "Mantık dersleri çocuklara ne kazandırır?", "items": [
+    { "t": "Analitik düşünme", "d": "Bilgiyi analiz etmek, olaylar arasında bağ kurmak ve doğru sonuca ulaşmak." },
+    { "t": "Dikkat ve odaklanma", "d": "Dikkati bir noktaya yöneltmek, ayrıntıları görmek ve görevleri özenle yapmak." },
+    { "t": "Problem çözme", "d": "Karşılaşılan zorluklara farklı yaklaşımlar bulmak ve çözüm yolları düşünmek." },
+    { "t": "Uzamsal düşünme", "d": "Şekilleri tanımak, canlandırmak, yönleri belirlemek ve görsel bağlantılar kurmak." },
+    { "t": "Bağımsız karar verme", "d": "Kendi fikrini ifade etmek, cevabını temellendirmek ve özgürce düşünmek." }
+   ] },
+   { "type": "table", "title": "Derslerimizde hangi konular işleniyor?", "items": [
+    { "k": "Sayısal mantık", "v": "Sayı dizileri, örüntüler" },
+    { "k": "Şekil mantığı", "v": "Şekiller, simetri, eşleştirmeler" },
+    { "k": "Görsel mantık", "v": "Resimler üzerinden analiz ve karşılaştırma" },
+    { "k": "Matematiksel mantık", "v": "Mantık problemleri ve hesaplamalar" },
+    { "k": "Sözel mantık", "v": "Kelime ilişkileri, analojiler" },
+    { "k": "Sıralama", "v": "Olayları doğru sıraya koyma" },
+    { "k": "Uzamsal mantık", "v": "Yön, döndürme ve canlandırma" },
+    { "k": "Problem çözme", "v": "Çok aşamalı görevler" }
+   ] },
+   { "type": "cards", "title": "Kimler için?", "lead": "Program 1–9. sınıf öğrencileri için tasarlanmıştır.", "items": [
+    { "t": "1–3. sınıflar", "d": "Temel mantıksal düşünme, basit diziler, şekiller ve karşılaştırmalar." },
+    { "t": "4–6. sınıflar", "d": "Analitik düşünme, matematiksel mantık, karmaşık problemler." },
+    { "t": "7–9. sınıflar", "d": "Çok aşamalı mantık, stratejik düşünme, zor olimpiyat soruları." }
+   ] },
+   { "type": "list", "title": "Hangi sınavlara hazırlığa yardımcı olur?", "items": ["Lise ve kolejlere giriş sınavları", "Okul içi bilgi yarışmaları", "Uluslararası Kanguru matematik yarışması", "Mantık ve matematik olimpiyatları", "Çeşitli zekâ yarışmaları"] },
+   { "type": "facts", "title": "Ders programı", "items": [
+    { "k": "Yaş ve sınıf", "v": "1–9. sınıf" }, { "k": "Ders sayısı", "v": "Haftada 2 kez" }, { "k": "Ders süresi", "v": "1 saat" },
+    { "k": "Eğitim şekli", "v": "Grup ve bireysel" }, { "k": "Yöntem", "v": "Teorik ve uygulamalı" }, { "k": "Değerlendirme", "v": "Testler ve gelişim takibi" }
+   ] },
+   { "type": "steps", "title": "Çocuğun gelişimini nasıl ölçüyoruz?", "items": ["Başlangıç seviyesi belirlenir.", "Öğrencinin güçlü ve geliştirilmesi gereken yönleri ortaya çıkarılır.", "Belirli aralıklarla testler yapılır.", "Görevlerin zorluk seviyesi kademeli olarak artırılır.", "Veliye çocuğun gelişimi hakkında bilgi verilir."] },
+   { "type": "note", "title": "Mantık dersleri neden önemli?", "text": "Çünkü gelecekte başarılı olmak için yalnızca bilgili olmak yetmez. İnsan öğrendiği bilgiyi analiz etmeyi, doğru kararlar vermeyi ve karşılaştığı sorunlara çözüm bulmayı bilmelidir." }
+  ]
+ },
+ "reading": {
+  "name": "Hızlı okuma ve okuduğunu anlama", "tag": "2 aylık çocuk programı",
+  "headline": "Hızlı okuyan değil, okuduğunu anlayan bir nesil yetiştiriyoruz!",
+  "summary": "Doğru ve hızlı okuma alışkanlığı, okuduğunu anlama, hatırlama ve analiz etme.",
+  "highlights": ["Okuma tekniği ve hız", "Okuduğunu anlama ve analiz", "Hafıza ve dikkat"],
+  "intro": ["Programın amacı çocuklarda doğru ve hızlı okuma alışkanlıkları kazandırmak, okuduklarını anlama, hatırlama ve analiz etme becerilerini geliştirmektir.", "Program 2 ay sürer ve teorik ile uygulamalı derslerden oluşur."],
+  "blocks": [
+   { "type": "curriculum", "title": "Haftalık program", "months": [
+    { "t": "1. ay: Okuma tekniği ve okuma becerisinin gelişimi", "weeks": [
+     { "t": "Başlangıç değerlendirmesi ve okuma seviyesi", "items": ["Öğrencinin başlangıç okuma seviyesinin belirlenmesi", "Okuma hızının ölçülmesi", "Doğru telaffuz ve artikülasyon çalışmaları", "Harf, hece ve kelime okuma", "Bireysel gelişim yönünün belirlenmesi"] },
+     { "t": "Hızlı okuma teknikleri", "items": ["Hece ile okuma çalışmaları", "Kelimeleri bütün olarak görerek okuma", "Kelime tanıma hızının artırılması", "Görsel dikkatin geliştirilmesi", "Okurken duraksamaların azaltılması"] },
+     { "t": "Görme alanının genişletilmesi", "items": ["Kelime gruplarını okuma", "Satır boyunca göz hareketlerinin geliştirilmesi", "Kelime ve ifadeleri hızlı tanıma", "Dikkat ve görsel algı çalışmaları", "Göz koordinasyonu egzersizleri"] },
+     { "t": "Akıcı ve ifadeli okuma", "items": ["Metinleri doğru tonlamayla okuma", "Noktalama işaretlerine uygun okuma", "Hız ve doğruluk dengesinin kurulması", "Kelime ve cümleleri ifadeli okuma", "Metin üzerinde uygulamalı çalışmalar"] }
+    ] },
+    { "t": "2. ay: Okuduğunu anlama, hafıza ve analiz", "weeks": [
+     { "t": "Okuduğunu anlama becerisi", "items": ["Metnin ana fikrini belirleme", "Metinle ilgili soruları cevaplama", "Metnin içeriğini açıklama", "Olayların sırasını belirleme", "Ana ve yardımcı bilgileri ayırt etme"] },
+     { "t": "Hafızanın geliştirilmesi", "items": ["Okunan bilgileri akılda tutma", "Metin üzerinde hafıza çalışmaları", "Kelime ve cümleleri akılda tutma", "Kısa süreli hafıza egzersizleri", "Okunanı yeniden anlatma"] },
+     { "t": "Analitik okuma ve düşünme", "items": ["Metinden sonuç çıkarma", "Sebep-sonuç ilişkilerini belirleme", "Metne uygun başlık seçme", "Metnin devamını tahmin etme", "Eleştirel ve yaratıcı düşünme çalışmaları"] },
+     { "t": "Final okuma ve değerlendirme", "items": ["Hızlı okuma final testi", "Okuduğunu anlama görevleri", "Metni serbestçe anlatma", "Başlangıç ve final sonuçlarının karşılaştırılması", "Öğrencinin gelişim raporunun hazırlanması"] }
+    ] }
+   ] },
+   { "type": "list", "title": "Program sonunda çocuk hangi becerileri kazanacak?", "items": ["Daha akıcı ve doğru okumak", "Kelimeleri daha hızlı tanımak", "Okurken dikkatini korumak", "Okuduğu metni anlamak", "Metnin ana fikrini belirlemek", "Okuduklarını hatırlamak", "İçeriği serbestçe anlatmak", "Okuduklarından sonuç çıkarmak"] },
+   { "type": "facts", "title": "Eğitim modeli", "items": [
+    { "k": "Program süresi", "v": "2 ay" }, { "k": "Hedef grup", "v": "Çocuklar" }, { "k": "Eğitim şekli", "v": "Grup ve bireysel" },
+    { "k": "Yöntem", "v": "Teorik ve uygulamalı" }, { "k": "Değerlendirme", "v": "Başlangıç ve final testi" }, { "k": "Ek materyal", "v": "Okuma metinleri ve çalışma kâğıtları" }
+   ] },
+   { "type": "note", "title": "Bright Minds Academy'nin farklı yaklaşımı", "text": "Bizim için hızlı okuma sadece çok kelime okumak demek değildir. Asıl amaç çocuğun okuduğunu anlaması, hatırlaması ve düşünerek analiz etmesidir.", "formula": "Hızlı okuma + Okuduğunu anlama + Hafıza + Dikkat = Bilinçli okuma becerisi" }
+  ]
+ },
+ "handwriting": {
+  "name": "Güzel yazı eğitimi", "tag": "2 ay · 16 ders",
+  "headline": "Düzgün yazı: doğru alışkanlık, güzel el yazısı, özgüven!",
+  "summary": "Doğru, okunaklı ve düzgün yazma becerisi. Her dersin kendine özgü yöntemi var.",
+  "highlights": ["Harflerin doğru yazılışı ve birleştirilmesi", "El ve parmak motor becerilerinin gelişimi", "Haftada 2 ders"],
+  "intro": ["Güzel yazı eğitimi, çocuklarda doğru, okunaklı ve düzgün yazma becerisini kazandırmak için hazırlanmış 2 aylık özel bir programdır.", "Dersler haftada 2 kez yapılır. Her dersin kendine özgü yöntemi ve uygulama sistemi vardır."],
+  "blocks": [
+   { "type": "list", "title": "Programın temel hedefleri", "items": ["Düzgün ve okunaklı yazma alışkanlığı kazandırmak", "Harflerin doğru yazılışını öğretmek", "Harflerin boyut ve biçimini korumak", "Harfler ve kelimeler arasında doğru mesafe bırakmak", "Defter üzerinde doğru yerleşim becerisini geliştirmek", "Yazma hızını ve kalitesini artırmak", "El ve parmak motor becerilerini geliştirmek"] },
+   { "type": "curriculum", "title": "Haftalık program", "months": [
+    { "t": "1. ay: Yazma becerisinin oluşturulması", "weeks": [
+     { "t": "Temel yazma becerileri", "items": ["Başlangıç yazı seviyesinin belirlenmesi", "Doğru oturuş ve defter konumu", "Kalemi doğru tutma", "El ve parmak hareketlerinin geliştirilmesi", "İlk çizgi çalışmaları"] },
+     { "t": "Harf öğelerinin yazılması", "items": ["Çizgi ve kavis çalışmaları", "Yuvarlak ve düz öğeler", "Harf parçalarının doğru oluşturulması", "Yazma yönünün öğretilmesi"] },
+     { "t": "Harflerin yazılması", "items": ["Küçük harflerin yazılması", "Büyük harflerin yazılması", "Harflerin boyut ve biçiminin korunması", "Harflerin satıra doğru yerleştirilmesi"] },
+     { "t": "Harflerin birleştirilmesi", "items": ["Harflerin doğru birleştirilmesi", "Hece ve kelime yazma", "Harfler arası mesafenin korunması", "Düzgün yazı alıştırmaları"] }
+    ] },
+    { "t": "2. ay: Düzgün ve akıcı yazı", "weeks": [
+     { "t": "Kelime ve cümle yazma", "items": ["Kelimeleri doğru yazma", "Cümle kurma yazı çalışmaları", "Kelimeler arası mesafenin korunması", "Yazı biçiminin oturtulması"] },
+     { "t": "Metin üzerinde çalışma", "items": ["Kısa metinleri yazarak aktarma", "Dikte çalışmaları", "Metni düzgün yazma", "Yazarken hataları fark etme"] },
+     { "t": "Yazma hızı ve kalitesi", "items": ["Süreli yazma çalışmaları", "Yazma hızının kademeli artırılması", "Harf biçiminin korunması", "Düzen ve hız dengesinin kurulması"] },
+     { "t": "Final değerlendirmesi", "items": ["Başlangıç ve final yazı örneklerinin karşılaştırılması", "Serbest yazma çalışmaları", "Dikte ve aktarma görevleri", "Öğrencinin gelişim seviyesinin değerlendirilmesi"] }
+    ] }
+   ] },
+   { "type": "list", "title": "Her dersin kendine özgü yöntemi var", "lead": "Çocuklar yalnızca harfleri tekrar tekrar yazmaz. Her ders özel bir yönteme göre kurulur:", "items": ["El motor becerilerini geliştiren çalışmalar", "Harf öğelerinin öğretilmesi", "Özel çizgi ve yazı alıştırmaları", "Kelime ve cümle yazma pratiği", "Bireysel hataların analizi ve düzeltilmesi"] },
+   { "type": "facts", "title": "Eğitim modeli", "items": [
+    { "k": "Program süresi", "v": "2 ay" }, { "k": "Ders sayısı", "v": "Haftada 2 kez" }, { "k": "Toplam ders", "v": "16 ders" },
+    { "k": "Eğitim şekli", "v": "Grup ve bireysel" }, { "k": "Yöntem", "v": "Her derse özel yöntem" }, { "k": "Değerlendirme", "v": "Başlangıç ve final sonucu" }
+   ] },
+   { "type": "note", "title": "Beklenen sonuç", "text": "Çocuk harfleri daha doğru oluşturmayı, kelime ve cümleleri düzgün yazmayı, defter kurallarına uymayı ve yazarken el hareketlerini daha iyi kontrol etmeyi öğrenir." }
+  ]
+ },
+ "teacherLogic": {
+  "name": "Mantık öğretmeni yetiştirme", "tag": "3 aylık profesyonel program",
+  "headline": "Mantık dersini öğretmeyi öğrenin",
+  "summary": "Mantık öğretim yöntemi, farklı yaş gruplarıyla çalışma ve bağımsız ders yürütme becerisi.",
+  "highlights": ["Başlangıçtan ileri seviyeye", "Uygulamalı ders deneyimi", "Ders planları ve öğretim materyalleri"],
+  "intro": ["Programın amacı katılımcılara mantık dersinin öğretim yöntemini, farklı yaş gruplarıyla çalışmayı, mantık sorularını açıklamayı ve bağımsız ders yürütmeyi kazandırmaktır.", "Program 3 ay sürer ve teorik ile uygulamalı eğitime dayanır."],
+  "blocks": [
+   { "type": "curriculum", "title": "Haftalık program", "months": [
+    { "t": "1. ay: Mantığın temelleri ve öğretim yöntemi", "weeks": [
+     { "t": "Mantık bilimine giriş", "items": ["Mantık kavramı ve temel ilkeleri", "Mantıksal düşünmenin oluşumu", "Çocuklarda analitik düşünmenin gelişimi", "Mantık derslerinin amaç ve görevleri", "Yaş gruplarına uygun öğretim yaklaşımları"] },
+     { "t": "Sayısal mantık", "items": ["Sayı dizileri", "Sayılar arasındaki örüntüler", "Eksik sayıları bulma", "Artan ve azalan diziler", "Matematiksel mantık problemleri"] },
+     { "t": "Şekil ve görsel mantık", "items": ["Geometrik şekiller", "Şekillerin karşılaştırılması", "Şekillerdeki örüntüler", "Simetri ve ayna görüntüsü", "Resim tamamlama"] },
+     { "t": "Öğretmen için yöntem", "items": ["Ders planlama", "Konuyu öğrenciye açıklama", "Görevleri zorluk seviyesine göre seçme", "Derste etkileşimli yöntemler kullanma", "İlk örnek dersin hazırlanması"] }
+    ] },
+    { "t": "2. ay: İleri seviye mantık", "weeks": [
+     { "t": "Uzamsal mantık", "items": ["Uzay ve yön kavramları", "Şekillerin döndürülmesi", "Şekilleri birleştirme ve ayırma", "Küp ve üç boyutlu şekiller", "Uzamsal düşünmenin geliştirilmesi"] },
+     { "t": "Sözel mantık", "items": ["Kelimeler arası ilişkiler", "Analojiler", "Benzerlik ve farklılık", "Fazla olan kelimeyi bulma", "Metinden mantıksal sonuç çıkarma"] },
+     { "t": "Matematiksel ve analitik mantık", "items": ["Mantık problemlerini çözme", "Karşılaştırma ve sınıflandırma", "Tablo ve şemalarla çalışma", "Çok aşamalı problemler", "Farklı çözüm yollarının öğretilmesi"] },
+     { "t": "Olimpiyat mantığı", "items": ["Kanguru tipi sorular", "Lise ve kolej giriş soruları", "Olimpiyat seviyesinde problemler", "Süre sınırlı soru çözümü", "Zor soruları açıklama yöntemi"] }
+    ] },
+    { "t": "3. ay: Uygulamalı öğretmenlik ve ders yürütme", "weeks": [
+     { "t": "Dersin düzenlenmesi", "items": ["Dersin giriş, ana ve kapanış aşamaları", "Öğrenci seviyesine uygun görev seçimi", "Grup ve bireysel ders yürütme", "Sınıfta dikkatin yönetimi", "Öğrenci motivasyonunun artırılması"] },
+     { "t": "Uygulamalı öğretmen hazırlığı", "items": ["Ders planlarının hazırlanması", "Çalışma kâğıtlarının hazırlanması", "Test ve değerlendirme materyallerinin hazırlanması", "Öğrencilerin bilgi seviyesinin ölçülmesi", "Eğitmen tarafından örnek ders"] },
+     { "t": "Bağımsız ders deneyimi", "items": ["Öğretmen adaylarının ders yürütmesi", "Farklı konuların anlatımı", "Öğrencilerle uygulamalı çalışma", "Adayın ders yönteminin değerlendirilmesi", "Hataların analizi ve düzeltilmesi"] },
+     { "t": "Final değerlendirmesi", "items": ["Teorik bilgi sınavı", "Uygulamalı görevler", "Bağımsız ders sunumu", "Ders planının savunulması", "Öğretmenlik becerisinin final değerlendirmesi"] }
+    ] }
+   ] },
+   { "type": "list", "title": "Program sonunda öğretmen adayı neler yapabilecek?", "items": ["1–9. sınıflar için mantık dersleri düzenlemek", "Farklı seviyelerde mantık sorularını açıklamak", "Kendi ders programını ve çalışma kâğıtlarını hazırlamak", "Lise, kolej ve olimpiyat hazırlığı yapmak", "Öğrencilerin gelişimini değerlendirmek", "Bağımsız olarak mantık öğretmeni olarak çalışmak"] },
+   { "type": "facts", "title": "Programın genel modeli", "items": [
+    { "k": "Süre", "v": "3 ay" }, { "k": "Eğitim yönü", "v": "Teorik + uygulamalı" }, { "k": "Haftalık program", "v": "1 konu bloğu" },
+    { "k": "Seviye", "v": "Başlangıç – ileri" }, { "k": "Final", "v": "Teorik ve uygulamalı sınav" }, { "k": "Ek", "v": "Ders planı ve öğretim materyalleri" }
+   ] }
+  ]
+ },
+ "teacherReading": {
+  "name": "Hızlı okuma öğretmeni yetiştirme", "tag": "2 aylık program",
+  "headline": "Hazır öğretim materyalleriyle öğretmen yetiştirme",
+  "summary": "Öğretmen adaylarına dersleri yürütmek için hazır öğretim materyalleri verilir.",
+  "highlights": ["Hazır ders materyalleri ve çalışma kâğıtları", "Okuduğunu anlama metinleri ve testler", "Öğretim yönergeleri ve ders planları"],
+  "intro": ["Bright Minds Academy'nin 2 aylık Hızlı Okuma Öğretmeni Yetiştirme programında öğretmen adaylarına dersleri yürütmek için hazır öğretim materyalleri verilir."],
+  "blocks": [
+   { "type": "list", "title": "Programa dahil olanlar", "items": ["Hızlı okuma için hazır ders materyalleri", "Konulara göre çalışma kâğıtları", "Kelime ve hece okuma materyalleri", "Görme alanını geliştiren çalışmalar", "Dikkat ve hafıza görevleri", "Okuduğunu anlama metinleri", "Metinlerle ilgili sorular ve testler", "Öğretmen için öğretim yönergeleri", "Ders planları ve uygulamalı görevler"] },
+   { "type": "note", "title": "Temel avantaj", "text": "Öğretmen adayı ders materyallerini sıfırdan hazırlamak zorunda kalmaz. Verilen hazır materyallerle dersleri planlamayı ve uygulamayı öğrenir." }
+  ]
+ }
+}

@@ -1,0 +1,306 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About us",
+    "programs": "Programmes",
+    "parents": "For parents",
+    "contact": "Contact",
+    "login": "Sign in",
+    "openApp": "Open my panel",
+    "trial": "Free trial lesson",
+    "menu": "Menu"
+  },
+  "footer": {
+    "tagline": "Mental arithmetic, memory, logic, speed reading and handwriting for children; professional training for teachers.",
+    "pages": "Pages",
+    "platform": "Platform",
+    "registerParent": "Sign up",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "home": {
+    "eyebrow": "Mental arithmetic & memory school",
+    "title": "Help your child learn to",
+    "titleAccent": "think in numbers",
+    "lead": "We start with the abacus and move on to calculating in the mind. Focus, memory and confidence grow with every lesson, and you follow the progress from your phone.",
+    "ctaPrograms": "See the programmes",
+    "point1": "Small groups",
+    "point2": "Online and in-class lessons",
+    "point3": "Reports for parents",
+    "chipTournament": "Group tournaments",
+    "chipTournamentSub": "Compete with friends",
+    "chipProgress": "Progress",
+    "chipProgressSub": "Daily and monthly",
+    "benefitsTitle": "What does mental arithmetic give a child?",
+    "benefitsLead": "It isn't only about calculating fast. Children learn to focus and to remember what they see and hear.",
+    "benefits": {
+      "focus": {
+        "t": "Focus and concentration",
+        "d": "Flash-card practice teaches a child to stay on one task for longer."
+      },
+      "speed": {
+        "t": "Fast calculation",
+        "d": "The abacus comes alive in the mind, so multi-digit sums need no paper."
+      },
+      "memory": {
+        "t": "Memory",
+        "d": "Children build the habit of remembering numbers and sequences as images."
+      },
+      "confidence": {
+        "t": "Confidence",
+        "d": "Small wins and tournaments make maths something to look forward to."
+      }
+    },
+    "programsTitle": "Our programmes",
+    "programsLead": "From mental arithmetic to logic, from speed reading to handwriting: programmes to suit your child's age and interests.",
+    "stepsTitle": "How do we start?",
+    "stepsLead": "From the first call to the first tournament, in four simple steps.",
+    "steps": {
+      "s1": {
+        "t": "Trial lesson",
+        "d": "Fill in the form and we call you to book a free trial lesson."
+      },
+      "s2": {
+        "t": "Level check",
+        "d": "The teacher looks at your child's age and level and picks the right group."
+      },
+      "s3": {
+        "t": "Regular lessons",
+        "d": "Group lessons online or in class, with homework on the platform in between."
+      },
+      "s4": {
+        "t": "You follow the results",
+        "d": "A teacher report after every lesson, plus attendance and progress charts."
+      }
+    },
+    "platformTitle": "Everything on one platform",
+    "platformLead": "Students, teachers and parents work in the same system, so nothing gets lost on paper.",
+    "platform": {
+      "trainer": {
+        "t": "Online trainer",
+        "d": "Flash practice built on abacus rules. Answers are scored automatically and kept in the history."
+      },
+      "homework": {
+        "t": "Homework",
+        "d": "The teacher sets it, the child does it at home, and the result shows up straight away."
+      },
+      "tournaments": {
+        "t": "Tournaments",
+        "d": "Contests within and between groups, with a leaderboard."
+      },
+      "lessons": {
+        "t": "Lesson schedule",
+        "d": "One click to join online lessons, and reminders for in-class ones."
+      },
+      "reports": {
+        "t": "Teacher reports",
+        "d": "Short feedback after each lesson, with photos and videos."
+      },
+      "materials": {
+        "t": "Materials",
+        "d": "Videos, PDFs and pictures for going over the lesson at home."
+      }
+    },
+    "ctaTitle": "The first lesson is free",
+    "ctaText": "See for yourself how your child takes to mental arithmetic."
+  },
+  "programs": {
+    "title": "Programmes",
+    "lead": "Development programmes for children and professional training for teachers. Each programme has its own method and a system for measuring results.",
+    "ages": "Ages {{ages}}",
+    "more": "Learn more",
+    "formatTitle": "How are lessons run?",
+    "formatLead": "Choose the format that suits your family. The programme and progress tracking are the same.",
+    "format": {
+      "online": {
+        "t": "Online",
+        "d": "Over Zoom or Google Meet. The link appears in the lesson schedule and you join in one click."
+      },
+      "class": {
+        "t": "In class",
+        "d": "A live lesson with the teacher: the child works with a real abacus, the teacher at their side."
+      },
+      "groups": {
+        "t": "Small groups",
+        "d": "Groups by age and level, so the teacher has time for every child."
+      }
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "My child struggles with maths. Can they still start?",
+        "a": "Yes. Lessons start from scratch and adapt to your child's level. Often these are exactly the children who rediscover an interest in maths."
+      },
+      {
+        "q": "Do we need to buy an abacus?",
+        "a": "Not for the trial lesson. Once lessons begin, the teacher will tell you what you need."
+      },
+      {
+        "q": "How much practice is needed at home?",
+        "a": "A short daily session is enough. Homework is on the platform and you can see the results too."
+      },
+      {
+        "q": "How can I follow my child's progress?",
+        "a": "The parent panel shows daily and monthly results, attendance, teacher reports and notifications."
+      },
+      {
+        "q": "Is the trial lesson really free?",
+        "a": "Yes. Fill in the form and we'll get in touch to agree on a time."
+      }
+    ],
+    "ctaTitle": "Not sure which programme fits?",
+    "ctaText": "At the trial lesson the teacher gets to know your child and makes a recommendation.",
+    "kidsTitle": "For children",
+    "kidsLead": "Programmes that develop attention, thinking, reading and writing skills.",
+    "teachersTitle": "Teacher training",
+    "teachersLead": "Professional programmes for those who want to teach logic or speed reading.",
+    "week": "Week {{n}}",
+    "enroll": "Enrol",
+    "enrollTeacher": "Apply for training",
+    "all": "All programmes",
+    "audience": {
+      "kids": "For children",
+      "teachers": "For teachers"
+    },
+    "teacherCtaTitle": "Want to become a teacher?",
+    "teacherCtaText": "Send a request and we'll tell you about the programme, schedule and fees."
+  },
+  "about": {
+    "title": "About BrightMinds",
+    "lead": "We teach children not to fear numbers, to focus, and to believe in what they can do.",
+    "storyTitle": "Our mission",
+    "story1": "Bright Minds Academy teaches children mental arithmetic, memory, logic, speed reading and handwriting. Our aim is to make learning an engaging game rather than rules to memorise.",
+    "story2": "We combine lessons with a modern platform: the teacher sets tasks, the child practises, the parent sees the results. What starts in class carries on at home.",
+    "method": {
+      "m1": {
+        "t": "Calculating on the abacus",
+        "d": "Moving the beads by hand to understand how numbers are built."
+      },
+      "m2": {
+        "t": "The abacus in the mind",
+        "d": "Picturing the abacus to calculate without paper or tools."
+      },
+      "m3": {
+        "t": "Speed and accuracy",
+        "d": "Strengthening the skill with flash cards, homework and tournaments."
+      }
+    },
+    "valuesTitle": "Our values",
+    "valuesLead": "Principles we follow in every lesson.",
+    "values": {
+      "v1": {
+        "t": "Attention for every child",
+        "d": "Small groups and a personal approach: nobody is left behind."
+      },
+      "v2": {
+        "t": "Visible progress",
+        "d": "Results are measured and shown in charts, not guessed."
+      },
+      "v3": {
+        "t": "Open with parents",
+        "d": "You always know what happened in the lesson."
+      },
+      "v4": {
+        "t": "A safe environment",
+        "d": "Children's data is protected and only seen by the people involved."
+      }
+    },
+    "teachersTitle": "Our teachers",
+    "teachersText": "Our teachers are trained in the mental arithmetic method and love working with children.",
+    "teachersPoints": [
+      "Trained in the method",
+      "A report to parents after every lesson",
+      "An approach that follows the child's pace"
+    ],
+    "ctaTitle": "Come and meet us",
+    "ctaText": "Join a free trial lesson and get to know the teacher and the method up close."
+  },
+  "parents": {
+    "title": "For parents",
+    "lead": "Follow your child's lessons, results and payments in one place, right on your phone.",
+    "features": {
+      "progress": {
+        "t": "Daily and monthly results",
+        "d": "Speed and accuracy charts show how your child is progressing."
+      },
+      "reports": {
+        "t": "Photo and video reports",
+        "d": "After the lesson the teacher writes feedback and adds photos and videos."
+      },
+      "attendance": {
+        "t": "Attendance",
+        "d": "Which lessons they attended and which they missed, at a glance."
+      },
+      "payments": {
+        "t": "Payments",
+        "d": "Monthly fees and what's outstanding: you can see exactly what's paid."
+      },
+      "notifications": {
+        "t": "Notifications",
+        "d": "Hear about new lessons, homework, tournaments and announcements right away."
+      },
+      "children": {
+        "t": "Several children, one account",
+        "d": "Manage all your children from a single parent account."
+      }
+    },
+    "accountTitle": "Your child's own account",
+    "accountText": "The parent creates the child's account. If you like, your child can sign in with their own login for homework and practice.",
+    "accountPoints": [
+      "You create your child's account",
+      "A separate login for the child (optional)",
+      "Children only see their own results"
+    ],
+    "preview": {
+      "speed": "Calculation speed",
+      "accuracy": "Accuracy",
+      "homework": "Homework",
+      "reportTitle": "New report",
+      "reportText": "The teacher wrote feedback on today's lesson"
+    },
+    "ctaTitle": "Create a parent account",
+    "ctaText": "Sign-up takes a minute. Then add your child.",
+    "register": "Sign up"
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Book a free trial lesson or send us your question. We'll get back to you soon.",
+    "detailsTitle": "Get in touch",
+    "detailsLead": "Call, message us or fill in the form.",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "whatsappWrite": "Message us on WhatsApp",
+    "formTitle": "Book a free trial lesson",
+    "formLead": "Leave your details and our administrator will call you.",
+    "parentName": "Parent's name",
+    "childAge": "Child's age",
+    "program": "Programme",
+    "programs": {
+      "mental": "Mental arithmetic",
+      "memory": "Memory development",
+      "logic": "Logic lessons",
+      "reading": "Speed reading and comprehension",
+      "handwriting": "Handwriting course",
+      "teacherLogic": "Logic teacher training",
+      "teacherReading": "Speed reading teacher training",
+      "unsure": "Not sure yet"
+    },
+    "message": "Question or note (optional)",
+    "messagePh": "For example: which days suit you?",
+    "submit": "Send request",
+    "consent": "By sending, you agree that we use your details only to contact you.",
+    "required": "Please fill in this field",
+    "phoneInvalid": "Enter a valid phone number",
+    "successTitle": "We've received your request!",
+    "successText": "Our administrator will contact you shortly.",
+    "again": "New request",
+    "error": "Sending failed. Please try again in a moment.",
+    "rateLimited": "Too many requests were sent. Please try again in an hour.",
+    "groupKids": "For children",
+    "groupTeachers": "Teacher training",
+    "yourName": "Your name",
+    "formTitleTeacher": "Apply for teacher training",
+    "formLeadTeacher": "Leave your details and our administrator will call you to tell you more about the programme."
+  }
+}
