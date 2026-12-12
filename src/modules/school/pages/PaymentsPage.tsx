@@ -1,8 +1,9 @@
-import { CheckOutlined, DeleteOutlined, DownOutlined, EditOutlined, PlusOutlined, SearchOutlined, ThunderboltOutlined, UndoOutlined, WalletOutlined } from '@ant-design/icons';
+import { CheckOutlined, DeleteOutlined, DownOutlined, EditOutlined, FileProtectOutlined, PlusOutlined, SearchOutlined, ThunderboltOutlined, UndoOutlined, WalletOutlined } from '@ant-design/icons';
 import { App, Button, DatePicker, Dropdown, Empty, Form, Input, InputNumber, Modal, Popconfirm, Progress, Segmented, Select, Skeleton, Table, Tag } from 'antd';
 import dayjs from 'dayjs';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useNavigate } from 'react-router-dom';
 import { PAYMENT_METHODS, type Payment, type PaymentMethod } from '@brightminds/shared';
 import { useStudents } from '@/modules/students/hooks/useStudents';
 import { schoolApi, usePayments, useSchoolMutation } from '@/services/school/api';
@@ -14,6 +15,7 @@ const monthLabel = (m: string) => dayjs(`${m}-01`).format('MMMM YYYY');
 
 const AdminPayments = () => {
   const { t } = useTranslation(); const { message } = App.useApp();
+  const nav = useNavigate();
   const [month, setMonth] = useState(dayjs().format('YYYY-MM'));
   const [filter, setFilter] = useState<'all' | 'unpaid' | 'paid'>('all');
   const [q, setQ] = useState('');
@@ -76,7 +78,7 @@ const AdminPayments = () => {
               ? <Tag color="green">✓ {t('pay.paid')}{p.method ? ` · ${t(`pay.methods.${p.method}`)}` : ''}</Tag> : <Tag color="red">{t('pay.unpaid')}</Tag> },
             { title: t('pay.paidAt'), dataIndex: 'paidAt', responsive: ['md'], render: (d: string | null) => (d ? dayjs(d).format('DD.MM.YYYY') : '—') },
             { title: t('pay.note'), dataIndex: 'note', responsive: ['lg'], ellipsis: true },
-            { title: '', key: 'act', width: 200, align: 'right', render: (_: unknown, p) => (
+            { title: '', key: 'act', width: 230, align: 'right', render: (_: unknown, p) => (
               <span className="bm-row-actions">
                 {p.status === 'unpaid' ? (
                   <Dropdown.Button size="small" type="primary" icon={<DownOutlined />} onClick={() => markPaid(p, 'cash')}
@@ -84,6 +86,7 @@ const AdminPayments = () => {
                     <CheckOutlined /> {t('pay.markPaid')}
                   </Dropdown.Button>
                 ) : <Button size="small" icon={<UndoOutlined />} onClick={() => run(() => update.mutateAsync({ id: p.id, patch: { status: 'unpaid' } }))}>{t('pay.markUnpaid')}</Button>}
+                <Button size="small" type="text" icon={<FileProtectOutlined />} onClick={() => nav(`/app/contracts?new=${p.studentId}`)} aria-label={t('pay.sendContract')} title={t('pay.sendContract')} />
                 <Button size="small" type="text" icon={<EditOutlined />} onClick={() => openEdit(p)} aria-label={t('school.edit')} />
                 <Popconfirm title={t('pay.deleteConfirm')} okButtonProps={{ danger: true }} onConfirm={() => run(() => remove.mutateAsync(p.id), t('school.deleted'))}>
                   <Button size="small" type="text" danger icon={<DeleteOutlined />} aria-label={t('school.delete')} />

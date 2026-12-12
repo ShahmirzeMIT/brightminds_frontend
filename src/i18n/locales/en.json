@@ -484,7 +484,9 @@
   "noStudents": "Students appear here once groups have members.",
   "upcoming": "Next 2 weeks",
   "noLessons": "No lessons planned",
-  "noMaterials": "No materials for this course yet"
+  "noMaterials": "No materials for this course yet",
+  "contractTemplate": "Contract template",
+  "contractTemplateHint": "Which contract is signed when someone enrols: the parent for children, the student themself for adults."
  },
  "tour": {
   "title": "Tournaments",
@@ -610,7 +612,8 @@
   "noneParentHint": "Monthly fees will appear here.",
   "parentDue": "To pay: {{amount}}",
   "parentDueHint": "Please pay at the school reception or by transfer.",
-  "parentAllPaid": "Everything is paid. Thank you!"
+  "parentAllPaid": "Everything is paid. Thank you!",
+  "sendContract": "Send contract"
  },
  "notif": {
   "title": "Notifications",
@@ -679,6 +682,22 @@
    "accessRequested": {
     "title": "New account request: {{name}}",
     "body": "{{email}} ({{as}}) is waiting for approval"
+   },
+   "contractSent": {
+    "title": "Please sign the contract: {{student}}",
+    "body": "Fill in and sign the contract for {{course}} and send it back."
+   },
+   "contractSubmitted": {
+    "title": "Signed contract: {{student}}",
+    "body": "{{course}} · check and approve"
+   },
+   "contractApproved": {
+    "title": "Contract approved: {{student}}",
+    "body": "{{course}}"
+   },
+   "contractRejected": {
+    "title": "Contract sent back: {{student}}",
+    "body": "{{reason}}"
    }
   }
  },
@@ -715,5 +734,147 @@
   "ageValue": "Age: {{age}}",
   "approveAs": "Role: {{role}}",
   "yourChoice": "Registered as: {{role}}"
+ },
+ "contract": {
+  "title": "Contracts",
+  "subtitleAdmin": "Enrolment contracts: send them, check the signed copy, approve.",
+  "subtitleFamily": "Your contracts with the school.",
+  "new": "Send contract",
+  "send": "Send",
+  "newHint": "Price, duration, programme and format are printed on the PDF and the family cannot change them. The family only fills in their own details and signs.",
+  "student": "Student",
+  "parent": "Parent",
+  "course": "Course",
+  "template": "Contract",
+  "templates": {
+   "parent": "Parent–child contract",
+   "student": "Contract with the student"
+  },
+  "price": "Course fee",
+  "priceHint": "The course's monthly fee is filled in; you can change it.",
+  "duration": "Duration",
+  "months": "months",
+  "programs": "Programme",
+  "programsRequired": "Choose at least one programme",
+  "programList": {
+   "earlyDev": "Early development",
+   "preschool": "Preschool preparation",
+   "zeka": "General development “Zəka”",
+   "mental": "Mental arithmetic",
+   "reading": "Reading",
+   "handwriting": "Handwriting",
+   "school": "Preschool / school programme",
+   "funMath": "Fun maths",
+   "logic": "Logic",
+   "accounting": "Accounting",
+   "graphicDesign": "Graphic design"
+  },
+  "format": "Format",
+  "formats": {
+   "inPerson": "In person",
+   "online": "Online",
+   "hybrid": "Hybrid"
+  },
+  "language": "Group language",
+  "languages": {
+   "az": "Azerbaijani",
+   "en": "English",
+   "ru": "Russian"
+  },
+  "statusLabel": "Status",
+  "status": {
+   "sent": "Waiting for signature",
+   "submitted": "To review",
+   "approved": "Approved",
+   "rejected": "Sent back"
+  },
+  "date": "Date",
+  "submittedOn": "Sent:",
+  "files": "Signed copy",
+  "noFiles": "Not yet",
+  "search": "Student, parent, course or number",
+  "none": "No contracts",
+  "noneAdminHint": "Send one with “Send contract”, or from the Payments page.",
+  "sentOk": "Contract sent. The family's panel stays locked until they sign it.",
+  "approve": "Approve",
+  "approvedToast": "Contract approved",
+  "reject": "Send back",
+  "rejectedToast": "Contract sent back to the family",
+  "rejectTitle": "Send back: {{name}}",
+  "rejectHint": "The family will see the reason. Their panel is locked again until they resend it.",
+  "rejectPlaceholder": "E.g. the ID card number is missing, no signature…",
+  "deleteConfirm": "Delete the contract and its uploaded files?",
+  "download": "Download contract (PDF)",
+  "downloadBlank": "Blank contract (PDF)",
+  "downloadFailed": "Could not download the PDF",
+  "gateTitle": "Please sign your contract",
+  "gateText": "To continue, fill in and sign the contract with the school and send it back here. The panel opens as soon as you send it.",
+  "step1Title": "Download the contract",
+  "step1Text": "Price, duration and programme are already filled in by the school.",
+  "step2Title": "Fill in the empty fields and sign",
+  "tipPhone": "On a phone: open the file in Adobe Acrobat Reader, tap the fields to type, sign with “Fill & Sign” and save.",
+  "tipComputer": "On a computer: open the PDF in Adobe Reader, fill in the fields, add your signature and save.",
+  "tipPaper": "Or print it, fill it in and sign by hand, then take a clear photo of every page.",
+  "step3Title": "Upload the completed contract",
+  "step3Text": "A PDF file or photos of the pages (JPG, PNG). Up to {{max}} files.",
+  "upload": "Choose a file or drop it here",
+  "uploadHint": "PDF, JPG, PNG · up to 15 MB each",
+  "tooLarge": "The file is larger than 15 MB",
+  "step4Title": "Send",
+  "submit": "Send contract",
+  "submitNeedsFile": "Upload the signed contract first.",
+  "submitConfirmTitle": "Send the contract?",
+  "submitConfirmText": "After sending you cannot change the files. The school will check and approve it.",
+  "submittedToast": "Contract sent. Thank you!",
+  "submittedText": "Contract sent; the school is checking it.",
+  "approvedText": "The contract is approved.",
+  "rejectedTitle": "The school sent the contract back. Please correct it and send it again:",
+  "noneFamily": "No contracts",
+  "noneFamilyHint": "When the school sends you a contract, it appears here.",
+  "priceTotal": "Total course cost",
+  "priceTotalHint": "Calculated as monthly fee × months; you can change it.",
+  "readTitle": "Read the contract",
+  "readText": "The price, duration and programme are already filled in by the centre. You can open the PDF and read it before signing.",
+  "howTitle": "How would you like to sign?",
+  "modeOnline": "Sign on the site",
+  "modeUpload": "Upload a PDF",
+  "fillTitle": "Enter your details",
+  "fieldRequired": "Please fill in this field",
+  "field": {
+   "parentName": "Parent's full name",
+   "parentIdCard": "ID card number",
+   "childName": "Child's full name",
+   "parentAddress": "Address",
+   "parentPhone": "Phone",
+   "studentName": "Student's full name",
+   "studentIdCard": "ID card / FIN"
+  },
+  "fieldHint": {
+   "parentIdCard": "AA1234567",
+   "parentAddress": "City, street, building, flat",
+   "parentPhone": "+994 50 123 45 67",
+   "studentIdCard": "AA1234567"
+  },
+  "signTitle": "Draw your signature",
+  "signText": "Sign in the box below with your finger (on a phone) or the mouse.",
+  "signHere": "Sign here",
+  "signClear": "Clear",
+  "agree": "I have read and accept the terms of the contract. This electronic signature is mine.",
+  "agreeRequired": "Please confirm that you accept the terms",
+  "signRequired": "Please sign first",
+  "signSubmit": "Sign and send",
+  "signConfirmTitle": "Sign and send the contract?",
+  "signConfirmText": "Your details and signature will be added to the contract and sent to the centre. They cannot be changed afterwards.",
+  "signedOnline": "Signed on the site",
+  "signedTitle": "Contract signed and sent",
+  "signedText": "You can view the signed PDF now. You will be notified when the centre approves it. The contract is always available under “Contracts”.",
+  "viewSigned": "View signed contract",
+  "previewButton": "View the PDF (preview)",
+  "previewTitle": "Check the contract",
+  "previewNote": "This is how the contract will be sent. If everything is correct, tick the agreement and send it.",
+  "previewOpen": "Open in a new tab",
+  "previewEdit": "Edit",
+  "previewFailed": "Could not show the preview. Please try again.",
+  "page": "Page"
  }
 }

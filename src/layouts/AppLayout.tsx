@@ -1,17 +1,18 @@
 import {
-  BellOutlined, BookOutlined, CalendarOutlined, CheckSquareOutlined, DashboardOutlined, FileTextOutlined, FolderOpenOutlined, FormOutlined, HomeOutlined,
+  BellOutlined, BookOutlined, CalendarOutlined, CheckSquareOutlined, DashboardOutlined, FileProtectOutlined, FileTextOutlined, FolderOpenOutlined, FormOutlined, HomeOutlined,
   IdcardOutlined, KeyOutlined, SafetyCertificateOutlined, LineChartOutlined, LogoutOutlined, MenuOutlined, TeamOutlined, ThunderboltOutlined, TrophyOutlined, UserOutlined, WalletOutlined,
 } from '@ant-design/icons';
-import { Badge, Button, Drawer, Layout, Menu, Select, Space, Tooltip, Typography } from 'antd';
-import type { Role } from '@brightminds/shared';
+import { Badge, Button, Drawer, Layout, Menu, Select, Space, Spin, Tooltip, Typography } from 'antd';
+import { CONTRACT_PENDING, type Role } from '@brightminds/shared';
 import { useEffect, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Outlet, useLocation, useNavigate } from 'react-router-dom';
 import { useAuth } from '@/app/providers/AuthProvider';
 import { ChangePasswordModal } from '@/modules/auth/components/ChangePasswordModal';
+import { ContractGate } from '@/modules/school/pages/ContractsPage';
 import { NotificationBell } from '@/modules/school/pages/NotificationsPage';
 import { firebaseAuth } from '@/services/firebase';
-import { useAccessRequests } from '@/services/school/api';
+import { useAccessRequests, useContracts } from '@/services/school/api';
 import { useAuthStore } from '@/stores/auth.store';
 import { useLanguageStore, type Locale } from '@/stores/language.store';
 import { useUiStore } from '@/stores/ui.store';
@@ -21,8 +22,9 @@ type Section = { type: 'group'; key: string; label: string; children: Leaf[] };
 /**
  * Navigation per role, in labelled sections. This is UX only; the API enforces access on every request.
  * `pendingAccess`: accounts waiting for approval, shown as a badge on "Access requests" (admins).
+ * `pendingContracts`: signed contracts waiting for the admin's review, shown as a badge on "Contracts".
  */
-export function menuFor(role: Role | undefined, t: (k: string) => string, pendingAccess = 0): Section[] {
+export function menuFor(role: Role | undefined, t: (k: string) => string, pendingAccess = 0, pendingContracts = 0): Section[] {
   const L = (key: string, icon: ReactNode, label: ReactNode): Leaf => ({ key, icon, label });
   const sec = (key: string, children: Leaf[]): Section => ({ type: 'group', key: `s-${key}`, label: t(`nav.sections.${key}`), children });
   const lessons = L('lessons', <CalendarOutlined />, t('nav.lessons'));
@@ -34,6 +36,8 @@ export function menuFor(role: Role | undefined, t: (k: string) => string, pendin
   const reports = L('reports', <FileTextOutlined />, t('report.titlePlural'));
   const notifications = L('notifications', <BellOutlined />, t('notif.title'));
   const training = L('training', <ThunderboltOutlined />, t('nav.training'));
+  const contracts = L('contracts', <FileProtectOutlined />, pendingContracts
+    ? <span className="bm-menu-badge">{t('contract.title')}<Badge count={pendingContracts} size="small" /></span> : t('contract.title'));
   switch (role) {
     case 'SUPER_ADMIN': case 'ADMIN':
       return [
@@ -43,7 +47,7 @@ export function menuFor(role: Role | undefined, t: (k: string) => string, pendin
           L('access', <SafetyCertificateOutlined />, <span className="bm-menu-badge">{t('access.title')}<Badge count={pendingAccess} size="small" /></span>),
           L('teachers', <IdcardOutlined />, t('school.teachers')), L('students', <UserOutlined />, t('school.students')),
         ]),
-        sec('results', [results, reports, L('payments', <WalletOutlined />, t('pay.title'))]),
+        sec('results', [results, reports, L('payments', <WalletOutlined />, t('pay.title')), contracts]),
         sec('practice', [training]),
       ];
     case 'TEACHER':
@@ -57,14 +61,14 @@ export function menuFor(role: Role | undefined, t: (k: string) => string, pendin
       return [
         sec('main', [L('dashboard', <HomeOutlined />, t('nav.students')), notifications]),
         sec('study', [lessons, assignments, attendance, tournaments, materials]),
-        sec('results', [results, reports, L('payments', <WalletOutlined />, t('pay.title'))]),
+        sec('results', [results, reports, L('payments', <WalletOutlined />, t('pay.title')), contracts]),
         sec('practice', [training]),
       ];
     default: // STUDENT signs in on their own
       return [
         sec('main', [L('dashboard', <HomeOutlined />, t('nav.myResults')), notifications]),
         sec('study', [lessons, assignments, tournaments, materials, attendance]),
-        sec('results', [results, reports]),
+        sec('results', [results, reports, contracts]),
         sec('practice', [training]),
       ];
   }
@@ -92,7 +96,14 @@ export const AppLayout = () => {
   const { logout, logoutLoading } = useAuth();
   const isAdmin = profile?.role === 'ADMIN' || profile?.role === 'SUPER_ADMIN';
   const access = useAccessRequests(isAdmin);
-  const items = menuFor(profile?.role, t, access.data?.filter((r) => r.status === 'pending').length ?? 0);
+  const isFamily = profile?.role === 'PARENT' || profile?.role === 'STUDENT';
+  const contracts = useContracts(isAdmin || isFamily);
+  // A family with a contract to sign (or to send again) sees only that until they send it.
+  const toSign = isFamily ? (contracts.data ?? []).filter((c) => CONTRACT_PENDING.includes(c.status)) : [];
+  const locked = toSign.length > 0;
+  const checking = isFamily && contracts.isLoading;
+  const items = locked ? [] : menuFor(profile?.role, t, access.data?.filter((r) => r.status === 'pending').length ?? 0,
+    isAdmin ? (contracts.data ?? []).filter((c) => c.status === 'submitted').length : 0);
   const [changePw, setChangePw] = useState(false);
   // Google-only accounts have no password to change.
   const hasPassword = !!firebaseAuth.currentUser?.providerData.some((p) => p.providerId === 'password');
@@ -101,7 +112,7 @@ export const AppLayout = () => {
   const menu = <Menu mode="inline" selectedKeys={selected ? [selected] : []} onClick={(i) => nav(`/app/${i.key}`)} items={items} />;
   return (
     <Layout style={{ minHeight: '100%' }}>
-      {mobile ? (
+      {locked || checking ? null : mobile ? (
         // Phones: the menu slides in from the left instead of taking a third of the screen.
         <Drawer open={drawer} onClose={() => setDrawer(false)} placement="left" width={280} closable={false} className="bm-sider bm-sider-drawer" styles={{ body: { padding: 0 } }}>
           <div className="bm-sider-brand"><span className="bm-sider-logo">B</span><span>BrightMinds</span></div>
@@ -115,7 +126,7 @@ export const AppLayout = () => {
       )}
       <Layout>
         <Layout.Header className="bm-header">
-          {mobile && <Button className="bm-burger" icon={<MenuOutlined />} onClick={() => setDrawer(true)} aria-label={t('nav.menu')} />}
+          {mobile && !locked && !checking && <Button className="bm-burger" icon={<MenuOutlined />} onClick={() => setDrawer(true)} aria-label={t('nav.menu')} />}
           <Space>
             <Typography.Text strong>{profile?.displayName}</Typography.Text>
             <Typography.Text type="secondary" className="bm-role">{t(`roles.${profile?.role ?? 'PARENT'}`)}</Typography.Text>
@@ -125,7 +136,9 @@ export const AppLayout = () => {
             <Button icon={<LogoutOutlined />} loading={logoutLoading} onClick={logout} aria-label={t('nav.logout')} />
           </Space>
         </Layout.Header>
-        <Layout.Content style={{ padding: 16 }}><Outlet /></Layout.Content>
+        <Layout.Content style={{ padding: 16 }}>
+          {checking ? <div className="flex h-full items-center justify-center"><Spin size="large" /></div> : locked ? <ContractGate contracts={toSign} /> : <Outlet />}
+        </Layout.Content>
         <ChangePasswordModal open={changePw} onClose={() => setChangePw(false)} />
       </Layout>
     </Layout>

@@ -579,3 +579,79 @@ body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; b
 .bm-signup-as b { font-size: 14px; line-height: 1.25; }
 .bm-signup-as small { font-size: 12px; line-height: 1.3; color: #64748b; }
 @media (max-width: 420px) { .bm-signup-as [role="radiogroup"] { grid-template-columns: 1fr; } }
+
+/* ---------- Contracts ---------- */
+.bm-tight { margin: 0; font-size: 12px; }
+.bm-contract-files { display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
+.bm-contract-files a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 220px; }
+.bm-contract-card { margin-bottom: 16px; }
+.bm-contract-card.is-sent, .bm-contract-card.is-rejected { border-color: #c7d2fe; box-shadow: 0 10px 30px -18px #4f46e599; }
+.bm-contract-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+.bm-contract-head h3 { margin: 0; color: #1e1b4b; font-size: 17px; }
+.bm-contract-head > div { flex: 1; min-width: 0; }
+.bm-contract-terms { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 16px; margin: 0 0 14px; padding: 12px 14px; background: #f8fafc; border-radius: 12px; }
+.bm-contract-terms dt { color: #64748b; font-size: 12px; }
+.bm-contract-terms dd { margin: 0; font-weight: 600; color: #1e293b; }
+.bm-contract-terms .wide { grid-column: 1 / -1; }
+.bm-contract-alert { margin-bottom: 14px; }
+.bm-contract-steps { list-style: none; counter-reset: step; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.bm-contract-steps > li { counter-increment: step; position: relative; padding: 0 0 14px 44px; border-bottom: 1px dashed #e2e8f0; }
+.bm-contract-steps > li:last-child { border-bottom: 0; padding-bottom: 0; }
+.bm-contract-steps > li::before { content: counter(step); position: absolute; left: 0; top: -2px; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 800; color: #fff; background: linear-gradient(135deg, #6366f1, #a855f7); }
+.bm-contract-steps > li > b { display: block; color: #1e1b4b; margin-bottom: 2px; font-size: 15px; }
+.bm-contract-steps .ant-upload-wrapper { display: block; margin-top: 8px; }
+.bm-contract-tips { margin: 6px 0 0; padding-left: 18px; color: #475569; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+.bm-contract-uploaded { list-style: none; padding: 0; margin: 6px 0 8px; display: flex; flex-direction: column; gap: 6px; }
+.bm-contract-uploaded li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 6px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.bm-contract-uploaded a { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bm-contract-done { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.bm-contract-gate { max-width: 860px; }
+.bm-gate-hero { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; background: linear-gradient(120deg, #eef2ff, #faf5ff); border-color: #c7d2fe; }
+.bm-gate-hero > .anticon { font-size: 28px; color: #4f46e5; margin-top: 2px; }
+.bm-gate-hero h2 { margin: 0 0 4px; font-size: 19px; color: #1e1b4b; }
+.bm-gate-hero p { margin: 0; color: #475569; }
+.bm-contract-programs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
+.bm-contract-mode { margin-top: 8px; }
+.bm-contract-mode .ant-segmented-item-label { padding-block: 4px; font-weight: 600; }
+.bm-contract-sign > b { display: block; color: #1e1b4b; margin: 0 0 6px; font-size: 15px; }
+.bm-contract-sign > p { margin: 0 0 8px; }
+.bm-contract-sign-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; margin-bottom: 4px; }
+.bm-contract-sign-grid .wide { grid-column: 1 / -1; }
+.bm-contract-sign-grid .ant-form-item { margin-bottom: 12px; }
+.bm-sign-pad { position: relative; border: 2px dashed #a5b4fc; border-radius: 14px; background: #fbfcff; overflow: hidden; }
+.bm-sign-pad canvas { display: block; width: 100%; touch-action: none; cursor: crosshair; position: relative; z-index: 1; }
+.bm-sign-hint { position: absolute; left: 18px; right: 18px; bottom: 34px; border-top: 1.5px solid #cbd5e1; padding-top: 4px; font-size: 12px; color: #94a3b8;
+  pointer-events: none; user-select: none; }
+.bm-sign-clear { position: absolute; top: 6px; right: 6px; z-index: 2; }
+.bm-contract-agree { display: flex; margin: 12px 0 14px; color: #334155; }
+.bm-signed-online { margin: 4px 0 0 6px; }
+@media (max-width: 640px) {
+  .bm-contract-sign-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .bm-contract-terms { grid-template-columns: 1fr 1fr; }
+  .bm-contract-programs { grid-template-columns: 1fr; }
+  .bm-contract-steps > li { padding-left: 38px; }
+  .bm-contract-steps > li::before { width: 26px; height: 26px; font-size: 13px; }
+  .bm-contract-steps .ant-btn-lg { width: 100%; }
+}
+.bm-contract-preview-btn { margin-top: 14px; }
+.bm-center { text-align: center; margin: 6px 0 0; }
+.bm-preview-note { margin-bottom: 12px; }
+.bm-preview-modal .ant-modal-body { max-height: 70vh; overflow-y: auto; }
+.bm-pdf-preview { display: flex; flex-direction: column; gap: 12px; background: #e2e8f0; padding: 10px; border-radius: 10px; }
+.bm-pdf-preview canvas { display: block; background: #fff; box-shadow: 0 1px 4px rgba(15, 23, 42, .15); border-radius: 2px; }
+.bm-pdf-preview:empty { display: none; }
+.bm-preview-footer { display: flex; flex-direction: column; gap: 10px; text-align: left; }
+.bm-preview-footer .bm-contract-agree { margin: 0; }
+.bm-preview-actions { display: flex; justify-content: flex-end; gap: 8px; }
+@media (max-width: 640px) {
+  .bm-preview-modal { max-width: 100vw; margin: 0; padding: 0; }
+  .bm-preview-modal .ant-modal-content { padding: 14px 12px; border-radius: 0; }
+  .bm-preview-modal .ant-modal-body { max-height: calc(100dvh - 230px); overflow-y: auto; }
+  .bm-pdf-preview { padding: 6px; gap: 8px; }
+  .bm-preview-note { font-size: 13px; padding: 8px 10px; flex-wrap: wrap; }
+  .bm-preview-note .ant-alert-action { margin: 4px 0 0 24px; flex-basis: 100%; }
+  .bm-preview-actions .ant-btn { flex: 1; }
+}

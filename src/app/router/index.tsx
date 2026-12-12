@@ -5,6 +5,7 @@ import { LoginPage } from '@/modules/auth/pages/LoginPage';
 import { RegisterPage } from '@/modules/auth/pages/RegisterPage';
 import { AccessPage } from '@/modules/school/pages/AccessPage';
 import { CourseDetailPage } from '@/modules/school/pages/CourseDetailPage';
+import { ContractsPage } from '@/modules/school/pages/ContractsPage';
 import { CoursesPage } from '@/modules/school/pages/CoursesPage';
 import { DashboardPage } from '@/modules/school/pages/DashboardPage';
 import { GroupDetailPage } from '@/modules/school/pages/GroupDetailPage';
@@ -60,6 +61,7 @@ export const router = createBrowserRouter([
         { element: <RoleGuard allow={[...STAFF]} />, children: [{ path: 'access', element: <AccessPage /> }, { path: 'teachers', element: <TeachersPage /> }, { path: 'courses', element: <CoursesPage /> }, { path: 'courses/:id', element: <CourseDetailPage /> }] },
         { element: <RoleGuard allow={['TEACHER', ...STAFF]} />, children: [{ path: 'overview', element: <DashboardPage /> }] },
         { element: <RoleGuard allow={['PARENT', ...STAFF]} />, children: [{ path: 'payments', element: <PaymentsPage /> }] },
+        { element: <RoleGuard allow={['PARENT', 'STUDENT', ...STAFF]} />, children: [{ path: 'contracts', element: <ContractsPage /> }] },
         { element: <RoleGuard allow={EVERYONE} />, children: [
           { path: 'lessons', element: <LessonsPage /> }, { path: 'attendance', element: <AttendancePage /> },
           { path: 'assignments', element: <AssignmentsPage /> }, { path: 'reports', element: <ReportsPage /> },

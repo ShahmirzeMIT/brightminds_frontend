@@ -11,6 +11,13 @@ export function setupInterceptors(api: AxiosInstance) {
   });
   api.interceptors.response.use(
     (r) => r.data, // unwrap {success,data,message} envelope → callers read .data
-    (err) => Promise.reject(normalizeError(err)),
+    async (err) => {
+      // PDF requests (responseType 'blob') get their JSON error body as a Blob: read it so the real message shows.
+      const data = err?.response?.data;
+      if (typeof Blob !== 'undefined' && data instanceof Blob && data.type.includes('json')) {
+        try { err.response.data = JSON.parse(await data.text()); } catch { /* keep the generic message */ }
+      }
+      return Promise.reject(normalizeError(err));
+    },
   );
 }

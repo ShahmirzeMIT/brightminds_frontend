@@ -1,6 +1,6 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import type {
-  AccessRequest, SignupRole, AppNotification, Assignment, BroadcastInput, Course, CreateAssignmentInput, CreateCourseInput, CreateGroupInput, CreateLessonInput,
+  AccessRequest, SignupRole, AppNotification, Assignment, Contract, CreateContractInput, PreviewContractInput, SignContractInput, BroadcastInput, Course, CreateAssignmentInput, CreateCourseInput, CreateGroupInput, CreateLessonInput,
   CreateMaterialInput, CreatePaymentInput, CreateReportInput, CreateTeacherInput, CreateTournamentInput, DashboardData, Group, GroupAnswerFeedback,
   GroupAttendance, GroupDetail, GroupSessionStarted, Lesson, LessonReport, Material, Payment, PaymentTotals, StudentAttendanceEntry, StudentProgress,
   TeacherSummary, Tournament, TournamentDetail, TrainingConfig, UploadResult,
@@ -65,6 +65,23 @@ export const schoolApi = {
   createPayment: (b: CreatePaymentInput) => post<Payment>('/payments', b),
   updatePayment: (id: string, b: Partial<Pick<Payment, 'amount' | 'status' | 'method' | 'note'>>) => patch<Payment>(`/payments/${id}`, b),
   deletePayment: (id: string) => del(`/payments/${id}`),
+  contracts: (studentId?: string) => get<Contract[]>('/contracts', { studentId }),
+  createContract: (b: CreateContractInput) => post<Contract>('/contracts', b),
+  /** The fillable PDF (terms printed on it), as a file for the browser to save. */
+  contractPdf: (id: string) => api.get<unknown, Blob>(`/contracts/${id}/pdf`, { responseType: 'blob', timeout: 60_000 }),
+  addContractFile: (id: string, file: File, onProgress?: (pct: number) => void) => api.post<unknown, Env<Contract>>(`/contracts/${id}/files`, file, {
+    params: { name: file.name }, headers: { 'Content-Type': file.type || 'application/octet-stream' }, timeout: 5 * 60_000,
+    onUploadProgress: (e) => e.total && onProgress?.(Math.round((e.loaded / e.total) * 100)),
+  }).then((r) => r.data),
+  removeContractFile: ({ id, index }: { id: string; index: number }) => api.delete<unknown, Env<Contract>>(`/contracts/${id}/files/${index}`).then((r) => r.data),
+  submitContract: (id: string) => post<Contract>(`/contracts/${id}/submit`),
+  /** The PDF with the typed fields and drawn signature, for a look before sending (nothing is saved). */
+  previewContract: ({ id, ...body }: PreviewContractInput & { id: string }) => api.post<unknown, Blob>(`/contracts/${id}/preview`, body, { responseType: 'blob', timeout: 60_000 }),
+  /** Fields typed + signature drawn on the site → the server makes the signed PDF and sends it. */
+  signContract: ({ id, ...body }: SignContractInput & { id: string }) => post<Contract>(`/contracts/${id}/sign`, body),
+  approveContract: (id: string) => post<Contract>(`/contracts/${id}/approve`),
+  rejectContract: ({ id, reason }: { id: string; reason: string }) => post<Contract>(`/contracts/${id}/reject`, { reason }),
+  deleteContract: (id: string) => del(`/contracts/${id}`),
   notifications: () => get<AppNotification[]>('/notifications'),
   readNotification: (id: string) => post<null>(`/notifications/${id}/read`),
   readAllNotifications: () => post<{ updated: number }>('/notifications/read-all'),
@@ -96,6 +113,7 @@ export const keys = {
   materials: ['materials'] as const,
   payments: (month?: string, studentId?: string) => ['payments', month ?? '', studentId ?? ''] as const,
   notifications: ['notifications'] as const,
+  contracts: ['contracts'] as const,
 };
 
 const opt = (id?: string | null) => ({ enabled: !!id });
@@ -121,6 +139,9 @@ export const useTournament = (id?: string | null) => useQuery({ queryKey: keys.t
 export const useMaterials = () => useQuery({ queryKey: keys.materials, queryFn: schoolApi.materials });
 export const usePayments = (month?: string, studentId?: string, enabled = true) =>
   useQuery({ queryKey: keys.payments(month, studentId), queryFn: () => schoolApi.payments({ month, studentId }), enabled });
+/** Contracts: every contract for admins, the family's own for parents / students. Polled so the admin badge stays current. */
+export const useContracts = (enabled = true) =>
+  useQuery({ queryKey: keys.contracts, queryFn: () => schoolApi.contracts(), enabled, refetchInterval: 60_000, refetchOnWindowFocus: true });
 /** Polled once a minute so the bell picks up new notifications without a reload. */
 export const useNotifications = () => useQuery({ queryKey: keys.notifications, queryFn: schoolApi.notifications, refetchInterval: 60_000, refetchOnWindowFocus: true });
 

@@ -484,7 +484,9 @@
   "noStudents": "Gruplara öğrenci eklenince burada görünür.",
   "upcoming": "Önümüzdeki 2 hafta",
   "noLessons": "Planlanmış ders yok",
-  "noMaterials": "Bu kurs için henüz materyal yok"
+  "noMaterials": "Bu kurs için henüz materyal yok",
+  "contractTemplate": "Sözleşme şablonu",
+  "contractTemplateHint": "Kayıtta hangi sözleşme imzalanır: çocuklar için veli, yetişkinler için öğrencinin kendisi."
  },
  "tour": {
   "title": "Turnuvalar",
@@ -610,7 +612,8 @@
   "noneParentHint": "Aylık ücretler burada görünecek.",
   "parentDue": "Ödenecek: {{amount}}",
   "parentDueHint": "Okul resepsiyonunda veya havale ile ödeyebilirsiniz.",
-  "parentAllPaid": "Her şey ödendi. Teşekkürler!"
+  "parentAllPaid": "Her şey ödendi. Teşekkürler!",
+  "sendContract": "Sözleşme gönder"
  },
  "notif": {
   "title": "Bildirimler",
@@ -679,6 +682,22 @@
    "accessRequested": {
     "title": "Yeni hesap talebi: {{name}}",
     "body": "{{email}} ({{as}}) onay bekliyor"
+   },
+   "contractSent": {
+    "title": "Lütfen sözleşmeyi imzalayın: {{student}}",
+    "body": "{{course}} kursu için sözleşmeyi doldurup imzalayın ve geri gönderin."
+   },
+   "contractSubmitted": {
+    "title": "İmzalı sözleşme: {{student}}",
+    "body": "{{course}} · kontrol edip onaylayın"
+   },
+   "contractApproved": {
+    "title": "Sözleşme onaylandı: {{student}}",
+    "body": "{{course}}"
+   },
+   "contractRejected": {
+    "title": "Sözleşme geri gönderildi: {{student}}",
+    "body": "{{reason}}"
    }
   }
  },
@@ -715,5 +734,147 @@
   "ageValue": "Yaş: {{age}}",
   "approveAs": "Rol: {{role}}",
   "yourChoice": "Kayıt türü: {{role}}"
+ },
+ "contract": {
+  "title": "Sözleşmeler",
+  "subtitleAdmin": "Kayıt sözleşmeleri: gönderin, imzalı nüshayı kontrol edin, onaylayın.",
+  "subtitleFamily": "Eğitim merkeziyle sözleşmeleriniz.",
+  "new": "Sözleşme gönder",
+  "send": "Gönder",
+  "newHint": "Ücret, süre, program ve eğitim şekli PDF'e basılır ve aile bunları değiştiremez. Aile yalnızca kendi bilgilerini doldurup imzalar.",
+  "student": "Öğrenci",
+  "parent": "Veli",
+  "course": "Kurs",
+  "template": "Sözleşme",
+  "templates": {
+   "parent": "Veli–çocuk sözleşmesi",
+   "student": "Öğrenciyle sözleşme"
+  },
+  "price": "Kurs ücreti",
+  "priceHint": "Kursun aylık ücreti yazılır, değiştirebilirsiniz.",
+  "duration": "Eğitim süresi",
+  "months": "ay",
+  "programs": "Program",
+  "programsRequired": "En az bir program seçin",
+  "programList": {
+   "earlyDev": "Erken gelişim",
+   "preschool": "Okul öncesi hazırlık",
+   "zeka": "Genel gelişim “Zəka”",
+   "mental": "Mental aritmetik",
+   "reading": "Okuma eğitimi",
+   "handwriting": "Yazı eğitimi",
+   "school": "Okul öncesi / okul programı",
+   "funMath": "Eğlenceli matematik",
+   "logic": "Mantık",
+   "accounting": "Muhasebe",
+   "graphicDesign": "Grafik tasarım"
+  },
+  "format": "Eğitim şekli",
+  "formats": {
+   "inPerson": "Yüz yüze",
+   "online": "Çevrimiçi",
+   "hybrid": "Karma"
+  },
+  "language": "Grup dili",
+  "languages": {
+   "az": "Azerbaycanca",
+   "en": "İngilizce",
+   "ru": "Rusça"
+  },
+  "statusLabel": "Durum",
+  "status": {
+   "sent": "İmza bekleniyor",
+   "submitted": "İnceleniyor",
+   "approved": "Onaylandı",
+   "rejected": "Geri gönderildi"
+  },
+  "date": "Tarih",
+  "submittedOn": "Gönderildi:",
+  "files": "İmzalı nüsha",
+  "noFiles": "Henüz yok",
+  "search": "Öğrenci, veli, kurs veya numara",
+  "none": "Sözleşme yok",
+  "noneAdminHint": "“Sözleşme gönder” düğmesiyle veya Ödemeler sayfasından gönderin.",
+  "sentOk": "Sözleşme gönderildi. Aile imzalayana kadar paneli kilitli kalır.",
+  "approve": "Onayla",
+  "approvedToast": "Sözleşme onaylandı",
+  "reject": "Geri gönder",
+  "rejectedToast": "Sözleşme aileye geri gönderildi",
+  "rejectTitle": "Geri gönder: {{name}}",
+  "rejectHint": "Aile nedeni görecek. Paneli yeniden gönderene kadar tekrar kilitlenir.",
+  "rejectPlaceholder": "Örn.: kimlik numarası yazılmamış, imza yok…",
+  "deleteConfirm": "Sözleşme ve yüklenen dosyalar silinsin mi?",
+  "download": "Sözleşmeyi indir (PDF)",
+  "downloadBlank": "Boş sözleşme (PDF)",
+  "downloadFailed": "PDF indirilemedi",
+  "gateTitle": "Lütfen sözleşmeyi imzalayın",
+  "gateText": "Devam etmek için eğitim merkeziyle sözleşmeyi doldurup imzalayın ve buradan geri gönderin. Gönderdiğiniz anda panel açılır.",
+  "step1Title": "Sözleşmeyi indirin",
+  "step1Text": "Ücret, süre ve program merkez tarafından yazılmıştır.",
+  "step2Title": "Boş alanları doldurun ve imzalayın",
+  "tipPhone": "Telefonda: dosyayı Adobe Acrobat Reader ile açın, alanlara dokunup yazın, “Fill & Sign” ile imzalayın ve kaydedin.",
+  "tipComputer": "Bilgisayarda: PDF'i Adobe Reader ile açın, alanları doldurun, imzanızı ekleyin ve kaydedin.",
+  "tipPaper": "Ya da yazdırın, elle doldurup imzalayın, her sayfanın net bir fotoğrafını çekin.",
+  "step3Title": "Doldurulmuş sözleşmeyi yükleyin",
+  "step3Text": "PDF dosyası veya sayfaların fotoğrafları (JPG, PNG). En fazla {{max}} dosya.",
+  "upload": "Dosya seçin veya buraya bırakın",
+  "uploadHint": "PDF, JPG, PNG · her biri 15 MB'a kadar",
+  "tooLarge": "Dosya 15 MB'tan büyük",
+  "step4Title": "Gönderin",
+  "submit": "Sözleşmeyi gönder",
+  "submitNeedsFile": "Önce imzalı sözleşmeyi yükleyin.",
+  "submitConfirmTitle": "Sözleşme gönderilsin mi?",
+  "submitConfirmText": "Gönderdikten sonra dosyalar değiştirilemez. Merkez kontrol edip onaylayacak.",
+  "submittedToast": "Sözleşme gönderildi. Teşekkürler!",
+  "submittedText": "Sözleşme gönderildi, merkez kontrol ediyor.",
+  "approvedText": "Sözleşme onaylandı.",
+  "rejectedTitle": "Merkez sözleşmeyi geri gönderdi. Düzeltip tekrar gönderin:",
+  "noneFamily": "Sözleşme yok",
+  "noneFamilyHint": "Merkez bir sözleşme gönderdiğinde burada görünür.",
+  "priceTotal": "Kursun toplam ücreti",
+  "priceTotalHint": "Aylık ücret × ay olarak hesaplanır, değiştirebilirsiniz.",
+  "readTitle": "Sözleşmeyi okuyun",
+  "readText": "Ücret, süre ve program merkez tarafından zaten yazıldı. İmzalamadan önce PDF'i açıp okuyabilirsiniz.",
+  "howTitle": "Nasıl imzalamak istersiniz?",
+  "modeOnline": "Sitede imzala",
+  "modeUpload": "PDF yükle",
+  "fillTitle": "Bilgilerinizi yazın",
+  "fieldRequired": "Bu alanı doldurun",
+  "field": {
+   "parentName": "Velinin adı soyadı",
+   "parentIdCard": "Kimlik kartı numarası",
+   "childName": "Çocuğun adı soyadı",
+   "parentAddress": "Adres",
+   "parentPhone": "Telefon",
+   "studentName": "Öğrencinin adı soyadı",
+   "studentIdCard": "Kimlik kartı / FIN"
+  },
+  "fieldHint": {
+   "parentIdCard": "AA1234567",
+   "parentAddress": "Şehir, sokak, bina, daire",
+   "parentPhone": "+994 50 123 45 67",
+   "studentIdCard": "AA1234567"
+  },
+  "signTitle": "İmzanızı çizin",
+  "signText": "Aşağıdaki kutuya parmağınızla (telefonda) veya fareyle imza atın.",
+  "signHere": "Buraya imza atın",
+  "signClear": "Temizle",
+  "agree": "Sözleşme şartlarını okudum ve kabul ediyorum. Bu elektronik imza bana aittir.",
+  "agreeRequired": "Şartları kabul ettiğinizi onaylayın",
+  "signRequired": "Önce imza atın",
+  "signSubmit": "İmzala ve gönder",
+  "signConfirmTitle": "Sözleşme imzalanıp gönderilsin mi?",
+  "signConfirmText": "Bilgileriniz ve imzanız sözleşmeye eklenecek ve merkeze gönderilecek. Sonradan değiştirilemez.",
+  "signedOnline": "Sitede imzalandı",
+  "signedTitle": "Sözleşme imzalandı ve gönderildi",
+  "signedText": "İmzalı PDF'i şimdi görüntüleyebilirsiniz. Merkez onayladığında bildirim alacaksınız. Sözleşme her zaman «Sözleşmeler» bölümünde.",
+  "viewSigned": "İmzalı sözleşmeyi görüntüle",
+  "previewButton": "PDF'i görüntüle (önizleme)",
+  "previewTitle": "Sözleşmeyi kontrol edin",
+  "previewNote": "Sözleşme bu şekilde gönderilecek. Her şey doğruysa onayı işaretleyip gönderin.",
+  "previewOpen": "Yeni sekmede aç",
+  "previewEdit": "Düzelt",
+  "previewFailed": "Önizleme gösterilemedi. Tekrar deneyin.",
+  "page": "Sayfa"
  }
 }

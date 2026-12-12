@@ -29,7 +29,7 @@ export const CoursesPage = () => {
   useEffect(() => {
     if (!editing) return;
     form.resetFields();
-    form.setFieldsValue(editing === 'new' ? { color: PRESETS[0] } : editing);
+    form.setFieldsValue(editing === 'new' ? { color: PRESETS[0], contractTemplate: 'parent' } : editing);
   }, [editing, form]);
   const close = () => { setEditing(null); if (params.get('new') || params.get('edit')) { params.delete('new'); params.delete('edit'); setParams(params, { replace: true }); } };
   // ?edit=<id> (from a course's own page) opens that course's form
@@ -103,6 +103,9 @@ export const CoursesPage = () => {
             <Form.Item name="durationWeeks" label={t('courses.durationWeeks')}><InputNumber min={1} max={104} className="w-full" /></Form.Item>
             <Form.Item name="lessonsPerWeek" label={t('courses.perWeek')}><InputNumber min={1} max={7} className="w-full" /></Form.Item>
           </div>
+          <Form.Item name="contractTemplate" label={t('courses.contractTemplate')} extra={t('courses.contractTemplateHint')}>
+            <Segmented block options={(['parent', 'student'] as const).map((v) => ({ value: v, label: t(`contract.templates.${v}`) }))} />
+          </Form.Item>
         </Form>
       </Modal>
     </div>

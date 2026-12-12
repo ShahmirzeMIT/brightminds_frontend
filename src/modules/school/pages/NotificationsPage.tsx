@@ -1,5 +1,5 @@
 import {
-  BellOutlined, CalendarOutlined, CheckOutlined, FileTextOutlined, PhoneOutlined, FolderOpenOutlined, FormOutlined, NotificationOutlined, SafetyCertificateOutlined,
+  BellOutlined, CalendarOutlined, CheckOutlined, FileProtectOutlined, FileTextOutlined, PhoneOutlined, FolderOpenOutlined, FormOutlined, NotificationOutlined, SafetyCertificateOutlined,
   SendOutlined, TrophyOutlined, WalletOutlined,
 } from '@ant-design/icons';
 import { App, Badge, Button, Empty, Form, Input, Popover, Segmented, Select, Skeleton } from 'antd';
@@ -20,6 +20,7 @@ const ICON: Record<NotificationType, ReactNode> = {
   tournament: <TrophyOutlined />, material: <FolderOpenOutlined />, announcement: <NotificationOutlined />,
   enquiry: <PhoneOutlined />,
   access: <SafetyCertificateOutlined />,
+  contract: <FileProtectOutlined />,
 };
 
 /** System events are translated for the reader; announcements show the sender's own text. */

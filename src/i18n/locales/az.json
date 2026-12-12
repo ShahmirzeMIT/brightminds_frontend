@@ -484,7 +484,9 @@
   "noStudents": "Qruplara şagird əlavə olunanda burada görünəcək.",
   "upcoming": "Növbəti 2 həftə",
   "noLessons": "Planlaşdırılmış dərs yoxdur",
-  "noMaterials": "Bu kurs üçün hələ material yoxdur"
+  "noMaterials": "Bu kurs üçün hələ material yoxdur",
+  "contractTemplate": "Müqavilə şablonu",
+  "contractTemplateHint": "Bu kursa yazılanda hansı müqavilə imzalanır: uşaqlar üçün valideyn, böyüklər üçün tələbənin özü."
  },
  "tour": {
   "title": "Turnirlər",
@@ -610,7 +612,8 @@
   "noneParentHint": "Aylıq ödənişlər burada görünəcək.",
   "parentDue": "Ödəniləcək: {{amount}}",
   "parentDueHint": "Məktəbin qəbulunda və ya köçürmə ilə ödəyə bilərsiniz.",
-  "parentAllPaid": "Hər şey ödənilib. Təşəkkür edirik!"
+  "parentAllPaid": "Hər şey ödənilib. Təşəkkür edirik!",
+  "sendContract": "Müqavilə göndər"
  },
  "notif": {
   "title": "Bildirişlər",
@@ -679,6 +682,22 @@
    "accessRequested": {
     "title": "Yeni hesab sorğusu: {{name}}",
     "body": "{{email}} ({{as}}) giriş üçün təsdiq gözləyir"
+   },
+   "contractSent": {
+    "title": "Müqaviləni imzalayın: {{student}}",
+    "body": "{{course}} kursu üçün müqaviləni doldurub imzalayın və geri göndərin."
+   },
+   "contractSubmitted": {
+    "title": "İmzalanmış müqavilə: {{student}}",
+    "body": "{{course}} · yoxlayıb təsdiqləyin"
+   },
+   "contractApproved": {
+    "title": "Müqavilə təsdiqləndi: {{student}}",
+    "body": "{{course}}"
+   },
+   "contractRejected": {
+    "title": "Müqavilə geri qaytarıldı: {{student}}",
+    "body": "{{reason}}"
    }
   }
  },
@@ -715,5 +734,147 @@
   "ageValue": "Yaşı: {{age}}",
   "approveAs": "Rol: {{role}}",
   "yourChoice": "Qeydiyyat növü: {{role}}"
+ },
+ "contract": {
+  "title": "Müqavilələr",
+  "subtitleAdmin": "Qeydiyyat müqavilələri: göndərin, imzalanmış nüsxəni yoxlayın, təsdiqləyin.",
+  "subtitleFamily": "Təhsil mərkəzi ilə müqavilələriniz.",
+  "new": "Müqavilə göndər",
+  "send": "Göndər",
+  "newHint": "Qiymət, müddət, proqram və tədris forması PDF-də çap olunur və valideyn onları dəyişə bilməz. Valideyn yalnız öz məlumatlarını doldurub imzalayır.",
+  "student": "Tələbə",
+  "parent": "Valideyn",
+  "course": "Kurs",
+  "template": "Müqavilə",
+  "templates": {
+   "parent": "Valideyn–uşaq müqaviləsi",
+   "student": "Tələbənin özü ilə müqavilə"
+  },
+  "price": "Kursun ödənişi",
+  "priceHint": "Kursun aylıq haqqı avtomatik yazılır, dəyişə bilərsiniz.",
+  "duration": "Tədris müddəti",
+  "months": "ay",
+  "programs": "Proqram",
+  "programsRequired": "Ən azı bir proqram seçin",
+  "programList": {
+   "earlyDev": "Erkən inkişaf proqramı",
+   "preschool": "Məktəbəqədər hazırlıq proqramı",
+   "zeka": "Ümuminkişaf “Zəka” proqramı",
+   "mental": "Mental Arifmetika",
+   "reading": "Oxu təlimi",
+   "handwriting": "Xətt təlimi",
+   "school": "Məktəbəqədər, Məktəb proqramı",
+   "funMath": "Əyləncəli riyaziyyat",
+   "logic": "Məntiq",
+   "accounting": "Mühasibat uçotu",
+   "graphicDesign": "Qrafik dizayn"
+  },
+  "format": "Tədris forması",
+  "formats": {
+   "inPerson": "Əyani",
+   "online": "Onlayn",
+   "hybrid": "Qarışıq"
+  },
+  "language": "Qrup dili",
+  "languages": {
+   "az": "Azərbaycan",
+   "en": "İngilis",
+   "ru": "Rus"
+  },
+  "statusLabel": "Status",
+  "status": {
+   "sent": "İmza gözlənilir",
+   "submitted": "Yoxlanılır",
+   "approved": "Təsdiqlənib",
+   "rejected": "Geri qaytarılıb"
+  },
+  "date": "Tarix",
+  "submittedOn": "Göndərilib:",
+  "files": "İmzalanmış nüsxə",
+  "noFiles": "Hələ yoxdur",
+  "search": "Tələbə, valideyn, kurs və ya nömrə",
+  "none": "Müqavilə yoxdur",
+  "noneAdminHint": "“Müqavilə göndər” düyməsi ilə və ya Ödənişlər səhifəsindən göndərin.",
+  "sentOk": "Müqavilə göndərildi. Valideyn imzalayana qədər paneli bağlı qalacaq.",
+  "approve": "Təsdiqlə",
+  "approvedToast": "Müqavilə təsdiqləndi",
+  "reject": "Geri qaytar",
+  "rejectedToast": "Müqavilə valideynə geri qaytarıldı",
+  "rejectTitle": "Geri qaytar: {{name}}",
+  "rejectHint": "Səbəbi valideyn görəcək. Onun paneli yenidən göndərənə qədər bağlanacaq.",
+  "rejectPlaceholder": "Məs.: Şəxsiyyət vəsiqəsinin nömrəsi yazılmayıb, imza yoxdur…",
+  "deleteConfirm": "Müqavilə və yüklənmiş fayllar silinsin?",
+  "download": "Müqaviləni endir (PDF)",
+  "downloadBlank": "Boş müqavilə (PDF)",
+  "downloadFailed": "PDF endirilmədi",
+  "gateTitle": "Müqaviləni imzalayın",
+  "gateText": "Davam etmək üçün təhsil mərkəzi ilə müqaviləni doldurub imzalayın və buradan geri göndərin. Göndərən kimi panel açılacaq.",
+  "step1Title": "Müqaviləni endirin",
+  "step1Text": "Qiymət, müddət və proqram artıq mərkəz tərəfindən yazılıb.",
+  "step2Title": "Boş xanaları doldurun və imzalayın",
+  "tipPhone": "Telefonda: faylı Adobe Acrobat Reader ilə açın, xanalara toxunub yazın, “Fill & Sign” ilə imza atın və saxlayın.",
+  "tipComputer": "Kompüterdə: PDF-i Adobe Reader ilə açın, xanaları doldurun, imzanı əlavə edin və saxlayın.",
+  "tipPaper": "Və ya çap edin, əl ilə doldurub imzalayın, hər səhifənin aydın şəklini çəkin.",
+  "step3Title": "Doldurulmuş müqaviləni yükləyin",
+  "step3Text": "PDF faylı və ya səhifələrin şəkilləri (JPG, PNG). Ən çoxu {{max}} fayl.",
+  "upload": "Faylı seçin və ya bura atın",
+  "uploadHint": "PDF, JPG, PNG · hər fayl 15 MB-a qədər",
+  "tooLarge": "Fayl 15 MB-dan böyükdür",
+  "step4Title": "Göndərin",
+  "submit": "Müqaviləni göndər",
+  "submitNeedsFile": "Əvvəlcə imzalanmış müqaviləni yükləyin.",
+  "submitConfirmTitle": "Müqavilə göndərilsin?",
+  "submitConfirmText": "Göndərdikdən sonra faylları dəyişmək olmur. Mərkəz yoxlayıb təsdiqləyəcək.",
+  "submittedToast": "Müqavilə göndərildi. Təşəkkür edirik!",
+  "submittedText": "Müqavilə göndərilib, mərkəz yoxlayır.",
+  "approvedText": "Müqavilə təsdiqlənib.",
+  "rejectedTitle": "Mərkəz müqaviləni geri qaytardı. Düzəldib yenidən göndərin:",
+  "noneFamily": "Müqavilə yoxdur",
+  "noneFamilyHint": "Mərkəz müqavilə göndərəndə burada görünəcək.",
+  "priceTotal": "Kursun ümumi dəyəri",
+  "priceTotalHint": "Aylıq haqq × ay sayı kimi hesablanır, dəyişə bilərsiniz.",
+  "readTitle": "Müqaviləni oxuyun",
+  "readText": "Qiymət, müddət və proqram artıq mərkəz tərəfindən yazılıb. İmzalamazdan əvvəl PDF-i açıb oxuya bilərsiniz.",
+  "howTitle": "Necə imzalamaq istəyirsiniz?",
+  "modeOnline": "Saytda imzala",
+  "modeUpload": "PDF yüklə",
+  "fillTitle": "Məlumatlarınızı yazın",
+  "fieldRequired": "Bu xananı doldurun",
+  "field": {
+   "parentName": "Valideynin adı, soyadı, ata adı",
+   "parentIdCard": "Şəxsiyyət vəsiqəsinin nömrəsi",
+   "childName": "Uşağın adı, soyadı",
+   "parentAddress": "Ünvan",
+   "parentPhone": "Telefon",
+   "studentName": "Tələbənin adı, soyadı, ata adı",
+   "studentIdCard": "Şəxsiyyət vəsiqəsi / FİN"
+  },
+  "fieldHint": {
+   "parentIdCard": "AA1234567",
+   "parentAddress": "Şəhər, küçə, ev, mənzil",
+   "parentPhone": "+994 50 123 45 67",
+   "studentIdCard": "AA1234567"
+  },
+  "signTitle": "İmzanızı çəkin",
+  "signText": "Barmağınızla (telefonda) və ya siçanla aşağıdakı xanada imza atın.",
+  "signHere": "Burada imza atın",
+  "signClear": "Təmizlə",
+  "agree": "Müqavilənin şərtlərini oxudum və qəbul edirəm. Bu elektron imza mənim imzamdır.",
+  "agreeRequired": "Şərtləri qəbul etdiyinizi təsdiqləyin",
+  "signRequired": "Əvvəlcə imza atın",
+  "signSubmit": "İmzala və göndər",
+  "signConfirmTitle": "Müqaviləni imzalayıb göndərək?",
+  "signConfirmText": "Yazdığınız məlumatlar və imzanız müqaviləyə əlavə olunacaq və mərkəzə göndəriləcək. Sonra dəyişmək olmur.",
+  "signedOnline": "Saytda imzalanıb",
+  "signedTitle": "Müqavilə imzalandı və göndərildi",
+  "signedText": "İmzalanmış PDF-ə indi baxa bilərsiniz. Mərkəz yoxlayıb təsdiqləyəndə bildiriş alacaqsınız. Müqaviləni hər zaman «Müqavilələr» bölməsində görə bilərsiniz.",
+  "viewSigned": "İmzalı müqaviləyə bax",
+  "previewButton": "PDF-ə bax (önizləmə)",
+  "previewTitle": "Müqaviləni yoxlayın",
+  "previewNote": "Müqavilə göndəriləndə belə görünəcək. Hər şey düzdürsə, razılığı qeyd edib göndərin.",
+  "previewOpen": "Yeni pəncərədə aç",
+  "previewEdit": "Düzəlt",
+  "previewFailed": "Önizləməni göstərmək alınmadı. Yenidən cəhd edin.",
+  "page": "Səhifə"
  }
 }
